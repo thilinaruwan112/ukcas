@@ -38,7 +38,7 @@ export default function CertificationPage() {
 
         <ScopeNotice title="Important Information">
           <p>
-            Certificates issued through UKCAS non-regulated certification arrangements do not constitute government-regulated qualifications or professional licences.
+            Certificates are issued under the UKCAS certification framework and record the learner&apos;s completion of the relevant programme.
           </p>
           <p>
             Acceptance for employment, further education or professional purposes is determined by the relevant receiving organisation or regulatory authority.

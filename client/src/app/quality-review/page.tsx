@@ -56,7 +56,7 @@ export default function QualityReviewPage() {
 
         <ScopeNotice title="Scope of Quality Review">
           <p>
-            UKCAS Quality Review reflects an institution&apos;s assessment against the UKCAS private quality assurance framework. It does not constitute accreditation, government approval, statutory recognition or recognition by a national qualifications regulator.
+            UKCAS Quality Review reflects an institution&apos;s assessment against the UKCAS private quality assurance framework. Recognition of an institution or its programmes by other bodies is determined by those bodies.
           </p>
         </ScopeNotice>
 

@@ -51,7 +51,7 @@ export const mockBlogPosts: BlogPost[] = [
     date: '2024-07-15',
     imageUrl: 'https://images.unsplash.com/photo-1649860771747-ee7be7afa585?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlZHVjYXRpb24lMjBsZWFybmluZ3xlbnwwfHx8fDE3NTM2OTI3NzR8MA&ixlib=rb-4.1.0&q=80&w=1080',
     excerpt: 'An overview of the assessment areas reviewed under the UKCAS private quality assurance framework.',
-    content: '<p>UKCAS Institutional Quality Review is a private quality assurance service. Institutions are reviewed on governance, curriculum, teaching and learning, staff and resources, student support, assessment and quality improvement.</p><p>A UKCAS Quality Review does not constitute accreditation, government approval, statutory recognition or recognition by a national qualifications regulator.</p>',
+    content: '<p>UKCAS Institutional Quality Review is a private quality assurance service. Institutions are reviewed on governance, curriculum, teaching and learning, staff and resources, student support, assessment and quality improvement.</p><p>Each review is carried out against the UKCAS quality framework and supports continuous improvement.</p>',
   },
   {
     slug: 'why-choose-ukcas',

@@ -87,7 +87,7 @@ export default function RegistrationPage() {
               Complete the form below to begin the UKCAS quality review process.
             </CardDescription>
             <p className="max-w-md mx-auto text-xs text-muted-foreground pt-2">
-              UKCAS Quality Review reflects assessment against the UKCAS private quality assurance framework. It does not constitute accreditation, government approval, statutory recognition or recognition by a national qualifications regulator.
+              UKCAS Quality Review reflects assessment against the UKCAS private quality assurance framework. Recognition of an institution or its programmes by other bodies is determined by those bodies.
             </p>
           </CardHeader>
           <CardContent className="pt-6">

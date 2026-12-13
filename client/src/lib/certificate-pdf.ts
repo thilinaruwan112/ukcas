@@ -257,7 +257,7 @@ export async function generateCertificatePdf(params: {
     color: rgb(0, 0, 0),
   });
   page.drawText(
-    'Non-regulated educational certificate. Not a government-regulated qualification or professional licence.',
+    'UKCAS educational certificate issued under the UKCAS certification framework.',
     {
       x: 72,
       y: 124,

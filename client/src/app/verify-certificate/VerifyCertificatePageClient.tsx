@@ -172,7 +172,7 @@ export function VerifyCertificatePageClient() {
         <div className="w-full max-w-2xl rounded-xl border bg-muted/30 p-5 text-sm text-muted-foreground space-y-2">
           <p className="font-semibold text-foreground">Important Information</p>
           <p>
-            Successful verification confirms that a matching certificate record exists within the UKCAS system. It does not establish academic equivalence, government recognition, professional registration or eligibility to practise a regulated profession.
+            Successful verification confirms that a matching certificate record exists within the UKCAS system. Acceptance of a certificate for employment, further study or professional purposes is determined by the receiving organisation.
           </p>
           <p>
             For further assistance, contact{' '}

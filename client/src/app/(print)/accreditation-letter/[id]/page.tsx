@@ -145,7 +145,7 @@ export default function PrintAccreditationLetterPage() {
 
                             <p>This confirmation signifies that {institute.name} has met the applicable UKCAS criteria for educational quality, institutional integrity, and student support. This confirmation is valid until <span className="font-bold">{new Date(institute.accreditation_valid_until).toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric' })}</span>, subject to annual review.</p>
                             
-                            <p>UKCAS Quality Review reflects an institution&apos;s assessment against the UKCAS private quality assurance framework. It does not constitute accreditation, government approval, statutory recognition or recognition by a national qualifications regulator.</p>
+                            <p>UKCAS Quality Review reflects an institution&apos;s assessment against the UKCAS private quality assurance framework. Recognition of an institution or its programmes by other bodies is determined by those bodies.</p>
                             
                             <p>We congratulate {institute.name} on its commitment to excellence in education.</p>
                         </div>
