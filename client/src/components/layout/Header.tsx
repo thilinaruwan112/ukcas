@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet';
-import { Menu, ShieldCheck } from 'lucide-react';
+import { Menu } from 'lucide-react';
 import { Logo } from '@/components/Logo';
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
@@ -32,12 +32,7 @@ export default function Header() {
       <div className="hidden lg:block bg-slate-950 text-slate-300 text-xs border-b border-white/10">
         <div className="container mx-auto flex h-8 items-center justify-between px-4 md:px-6">
           <div className="flex items-center gap-4">
-            <span className="inline-flex items-center gap-1.5 font-medium text-slate-200">
-              <ShieldCheck className="h-3.5 w-3.5 text-amber-400" />
-              UK Register of Learning Providers (UKPRN): <span className="font-mono text-white">10099298</span>
-            </span>
-            <span className="text-slate-600">|</span>
-            <span>Company Reg. No: <span className="font-mono text-slate-200">16348189</span></span>
+            <span>Educational Quality Assurance &amp; Certification Services</span>
           </div>
           <div className="flex items-center gap-4 text-slate-300">
             <a href="mailto:info@ukcas.co.uk" className="hover:text-white transition-colors">

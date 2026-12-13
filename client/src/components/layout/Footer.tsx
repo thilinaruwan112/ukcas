@@ -1,5 +1,5 @@
 import { Logo } from "@/components/Logo";
-import { Facebook, Twitter, Linkedin, Mail, MapPin, ShieldCheck, ExternalLink } from "lucide-react";
+import { Facebook, Twitter, Linkedin, Mail, MapPin } from "lucide-react";
 import Link from "next/link";
 
 export default function Footer() {
@@ -57,23 +57,6 @@ export default function Footer() {
               <li><Link href="/login" className="text-slate-400 hover:text-white transition-colors">Institute &amp; Admin Portal</Link></li>
               <li><Link href="/verify-certificate" className="text-slate-400 hover:text-white transition-colors">Certificate Verification</Link></li>
             </ul>
-            <div className="mt-5 rounded-lg border border-slate-800 bg-slate-900/70 p-3 text-xs space-y-1.5">
-              <div className="flex items-center gap-1.5 text-amber-400 font-medium">
-                <ShieldCheck className="h-3.5 w-3.5" />
-                UK Provider Reference Number (UKPRN): 10099298
-              </div>
-              <p className="text-slate-400">Registered in England and Wales</p>
-              <p className="text-slate-400">Company Number: 16348189</p>
-              <a
-                href="https://www.ukrlp.co.uk/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-slate-300 hover:text-white underline underline-offset-4"
-              >
-                Verify on UKRLP
-                <ExternalLink className="h-3 w-3" />
-              </a>
-            </div>
           </div>
 
           <div className="lg:col-span-3">
@@ -94,11 +77,11 @@ export default function Footer() {
         </div>
 
         <p className="mt-12 text-xs leading-relaxed text-slate-500 max-w-4xl">
-          UKCAS provides quality assurance, certification and partnership services under its own quality framework. Company and UKPRN details are shown for identification purposes.
+          UKCAS provides quality assurance, certification and partnership services under its own quality framework.
         </p>
 
         <div className="border-t border-slate-800/80 mt-6 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-          <p>&copy; {new Date().getFullYear()} United Kingdom College of Advanced Studies Ltd. All Rights Reserved.</p>
+          <p>&copy; {new Date().getFullYear()} United Kingdom College of Advanced Studies Ltd. Registered in England and Wales, company no. 16348189. UKPRN 10099298.</p>
           <p>Quality &bull; Integrity &bull; Collaboration</p>
         </div>
       </div>

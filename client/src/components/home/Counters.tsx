@@ -1,9 +1,9 @@
 import { Building2, Globe, QrCode, ShieldCheck } from "lucide-react";
 
 const stats = [
-  { value: "UKRLP", label: "UKPRN #10099298", icon: ShieldCheck },
-  { value: "UK Ltd", label: "Reg. #16348189 (Est. 2025)", icon: Building2 },
-  { value: "24/7", label: "Instant QR Verification", icon: QrCode },
+  { value: "Review", label: "Institutional Quality Review", icon: ShieldCheck },
+  { value: "Certify", label: "Partner Certification", icon: Building2 },
+  { value: "24/7", label: "Online Certificate Verification", icon: QrCode },
   { value: "UKCAS", label: "Private Quality Framework", icon: Globe },
 ];
 
