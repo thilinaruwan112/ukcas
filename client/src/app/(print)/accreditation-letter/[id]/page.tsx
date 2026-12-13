@@ -108,7 +108,7 @@ export default function PrintAccreditationLetterPage() {
                             Back
                         </Button>
                         <span className="hidden sm:inline-block text-sm font-medium text-muted-foreground">
-                            Accreditation Letter &bull; <span className="text-foreground">{institute.name}</span>
+                            Partner Quality Confirmation &bull; <span className="text-foreground">{institute.name}</span>
                         </span>
                     </div>
                     <Button size="sm" onClick={handlePrint}>
@@ -121,7 +121,7 @@ export default function PrintAccreditationLetterPage() {
                 <div className="letter-container print-container relative w-[210mm] h-[297mm] bg-white shadow-lg print:shadow-none p-[50px] font-body text-black flex flex-col">
                     <div className="absolute inset-0 z-0 opacity-80">
                         <Image 
-                            src="https://content-provider.payshia.com/ukcas/institutes/1/docs/ukcas-letter-head.jpg" 
+                            src="/images/brand/letterhead.jpg" 
                             alt="Letterhead" 
                             fill
                             objectFit="cover"
@@ -137,15 +137,15 @@ export default function PrintAccreditationLetterPage() {
                         </div>
 
                         <div className="mt-8 space-y-6 text-base leading-relaxed">
-                            <h1 className="text-xl font-bold underline">Confirmation of UKCAS Accreditation</h1>
+                            <h1 className="text-xl font-bold underline">Confirmation of UKCAS Partner Quality Review</h1>
 
                             <p>Dear Sir/Madam,</p>
                             
-                            <p>We are pleased to confirm that <span className="font-bold">{institute.name}</span>, holding the UKCAS Provider Code <span className="font-bold">{institute.code}</span>, is a fully accredited institution by the United Kingdom College of Advanced Studies (UKCAS).</p>
+                            <p>We are pleased to confirm that <span className="font-bold">{institute.name}</span>, holding the UKCAS Provider Code <span className="font-bold">{institute.code}</span>, has completed a quality review under the United Kingdom College of Advanced Studies (UKCAS) private quality assurance framework.</p>
 
-                            <p>This accreditation signifies that {institute.name} has successfully met our rigorous standards for educational quality, institutional integrity, and student support. The accreditation is valid until <span className="font-bold">{new Date(institute.accreditation_valid_until).toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric' })}</span>, subject to annual review.</p>
+                            <p>This confirmation signifies that {institute.name} has met the applicable UKCAS criteria for educational quality, institutional integrity, and student support. This confirmation is valid until <span className="font-bold">{new Date(institute.accreditation_valid_until).toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric' })}</span>, subject to annual review.</p>
                             
-                            <p>UKCAS is a prestigious international body dedicated to advancing academic and professional standards worldwide. Our accreditation provides assurance to students, parents, and employers that an institution offers high-quality education that is globally recognized.</p>
+                            <p>UKCAS Quality Review reflects an institution&apos;s assessment against the UKCAS private quality assurance framework. Recognition of an institution or its programmes by other bodies is determined by those bodies.</p>
                             
                             <p>We congratulate {institute.name} on its commitment to excellence in education.</p>
                         </div>
@@ -154,14 +154,14 @@ export default function PrintAccreditationLetterPage() {
                             <p>Yours faithfully,</p>
                             <div className="relative h-16 w-48 mt-2">
                                 <Image 
-                                    src="https://content-provider.payshia.com/ukcas/institutes/1/docs/sign-updated.png" 
+                                    src="/images/brand/signature.jpg" 
                                     alt="Signature"
                                     layout="fill"
                                     objectFit="contain"
                                 />
                             </div>
                             <div className="border-t-2 border-black w-52 pt-2 mt-2 text-sm">
-                                <p className="font-bold">Director of Accreditation</p>
+                                <p className="font-bold">Authorised Signatory</p>
                                 <p>United Kingdom College of Advanced Studies</p>
                             </div>
                         </div>

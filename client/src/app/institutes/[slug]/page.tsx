@@ -1,3 +1,4 @@
+import { partnerStatusLabel } from '@/lib/status-label';
 import { notFound } from 'next/navigation';
 import { Card, CardContent } from "@/components/ui/card";
 import type { ApiInstitute } from '@/lib/types';
@@ -40,28 +41,28 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     .filter(Boolean)
     .join(', ');
   
-  const description = `View accreditation details for ${institute.name}, located in ${fullAddress}. Status: ${institute.accreditation_status}.`;
+  const description = `View UKCAS partner details for ${institute.name}, located in ${fullAddress}. Status: ${partnerStatusLabel(institute.accreditation_status)}.`;
   
   const imageUrl = institute.cover_image_path || institute.logo_path;
 
   return {
-    title: `${institute.name} | UKCAS Accredited`,
+    title: `${institute.name} | UKCAS Partner Directory`,
     description: description,
      openGraph: {
-      title: `${institute.name} | UKCAS Accredited`,
+      title: `${institute.name} | UKCAS Partner Directory`,
       description: description,
       images: imageUrl ? [
         {
           url: imageUrl,
           alt: `${institute.name} Image`,
         },
-      ] : [{ url: 'https://content-provider.pharmacollege.lk/ukcas/logo-long-1.png' }],
+      ] : [{ url: '/images/brand/logo-long.png' }],
     },
      twitter: {
       card: 'summary_large_image',
-      title: `${institute.name} | UKCAS Accredited`,
+      title: `${institute.name} | UKCAS Partner Directory`,
       description: description,
-      images: imageUrl ? [imageUrl] : ['https://content-provider.pharmacollege.lk/ukcas/logo-long-1.png'],
+      images: imageUrl ? [imageUrl] : ['/images/brand/logo-long.png'],
     }
   }
 }
@@ -129,7 +130,7 @@ export default async function InstituteDetailPage({ params }: { params: { slug: 
 
                         <div className="mt-8 grid md:grid-cols-2 lg:grid-cols-3 gap-6 text-sm">
                             <InfoItem label="Institute ID" value={institute.code} icon={<Fingerprint className="w-4 h-4 text-muted-foreground" />}/>
-                            <InfoItem label="Accreditation Status" value={institute.accreditation_status} />
+                            <InfoItem label="Partner Status" value={partnerStatusLabel(institute.accreditation_status)} />
                             <InfoItem label="Valid Until" value={new Date(institute.accreditation_valid_until).toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric' })} />
                             <InfoItem label="Institute Type" value={institute.type} />
                             <InfoItem label="Email" value={institute.email} icon={<Mail className="w-4 h-4 text-muted-foreground" />}/>

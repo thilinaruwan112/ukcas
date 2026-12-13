@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet';
-import { Menu, ShieldCheck } from 'lucide-react';
+import { Menu } from 'lucide-react';
 import { Logo } from '@/components/Logo';
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
@@ -17,12 +17,11 @@ export default function Header() {
 
   const navLinks = [
     { href: '/', label: t('Header.home') },
-    { href: '/services', label: t('Header.services') },
-    { href: '/institutes', label: 'Institutes' },
-    { href: '/verify-certificate', label: t('Header.verify') },
-    { href: '/blog', label: t('Header.blog') },
-    { href: '/events', label: t('Header.events') },
     { href: '/about', label: t('Header.about') },
+    { href: '/services', label: t('Header.services') },
+    { href: '/partnerships', label: t('Header.partnerships') },
+    { href: '/institutes', label: t('Header.directory') },
+    { href: '/verify-certificate', label: t('Header.verify') },
   ];
 
   const isActive = (href: string) =>
@@ -33,19 +32,14 @@ export default function Header() {
       <div className="hidden lg:block bg-slate-950 text-slate-300 text-xs border-b border-white/10">
         <div className="container mx-auto flex h-8 items-center justify-between px-4 md:px-6">
           <div className="flex items-center gap-4">
-            <span className="inline-flex items-center gap-1.5 font-medium text-slate-200">
-              <ShieldCheck className="h-3.5 w-3.5 text-amber-400" />
-              UK Register of Learning Providers (UKPRN): <span className="font-mono text-white">10099298</span>
-            </span>
-            <span className="text-slate-600">|</span>
-            <span>Company Reg. No: <span className="font-mono text-slate-200">16348189</span></span>
+            <span>{t('Header.tagline')}</span>
           </div>
           <div className="flex items-center gap-4 text-slate-300">
             <a href="mailto:info@ukcas.co.uk" className="hover:text-white transition-colors">
               info@ukcas.co.uk
             </a>
             <span className="text-slate-600">|</span>
-            <span>London, United Kingdom</span>
+            <span>{t('Header.location')}</span>
           </div>
         </div>
       </div>
@@ -80,7 +74,7 @@ export default function Header() {
             <Link href="/login">{t('Header.login')}</Link>
           </Button>
           <Button size="sm" asChild className="rounded-full px-5 shadow-sm">
-            <Link href="/registration">{t('Header.register')}</Link>
+            <Link href="/partnerships">{t('Header.register')}</Link>
           </Button>
         </div>
 
@@ -128,7 +122,7 @@ export default function Header() {
                     <Link href="/login">{t('Header.login')}</Link>
                   </Button>
                   <Button asChild>
-                    <Link href="/registration">{t('Header.register')}</Link>
+                    <Link href="/partnerships">{t('Header.register')}</Link>
                   </Button>
                 </div>
               </div>

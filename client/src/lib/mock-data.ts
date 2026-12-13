@@ -1,4 +1,4 @@
-import type { Institute, BlogPost, Event, Certificate, AdminUser, Student } from './types';
+import type { Institute, BlogPost, Certificate, AdminUser, Student } from './types';
 
 export const mockInstitutes: Institute[] = [
   {
@@ -45,41 +45,22 @@ export const mockInstitutes: Institute[] = [
 
 export const mockBlogPosts: BlogPost[] = [
   {
-    slug: 'the-future-of-accreditation',
-    title: 'The Future of Higher Education Accreditation',
-    author: 'Dr. Jane Doe',
+    slug: 'ukcas-quality-review',
+    title: 'What a UKCAS Institutional Quality Review Covers',
+    author: 'UKCAS Team',
     date: '2024-07-15',
     imageUrl: 'https://images.unsplash.com/photo-1649860771747-ee7be7afa585?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlZHVjYXRpb24lMjBsZWFybmluZ3xlbnwwfHx8fDE3NTM2OTI3NzR8MA&ixlib=rb-4.1.0&q=80&w=1080',
-    excerpt: 'Exploring how technology and global standards are shaping the future of university accreditation.',
-    content: '<p>The world of higher education is undergoing a seismic shift. In this article, we delve into the trends that are redefining what it means for an institution to be accredited in the 21st century.</p>',
+    excerpt: 'An overview of the assessment areas reviewed under the UKCAS private quality assurance framework.',
+    content: '<p>UKCAS Institutional Quality Review is a private quality assurance service. Institutions are reviewed on governance, curriculum, teaching and learning, staff and resources, student support, assessment and quality improvement.</p><p>Each review is carried out against the UKCAS quality framework and supports continuous improvement.</p>',
   },
   {
     slug: 'why-choose-ukcas',
-    title: 'Why a UKCAS Accreditation Matters for Your Institute',
-    author: 'John Smith',
+    title: 'How UKCAS Supports Partner Institutions',
+    author: 'UKCAS Team',
     date: '2024-06-28',
     imageUrl: 'https://images.unsplash.com/photo-1599081595468-de614fc93694?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlZHVjYXRpb24lMjBsZWFybmluZ3xlbnwwfHx8fDE3NTM2OTI3NzR8MA&ixlib=rb-4.1.0&q=80&w=1080',
-    excerpt: 'A UKCAS accreditation is more than a badge; it\'s a commitment to excellence and a passport to global recognition.',
-    content: '<p>Learn about the rigorous standards and benefits that come with a UKCAS accreditation, and how it can elevate your institution\'s profile on the world stage.</p>',
-  },
-];
-
-export const mockEvents: Event[] = [
-  {
-    slug: 'global-education-summit-2024',
-    title: 'Global Education Summit 2024',
-    date: '2024-11-05',
-    location: 'London, UK',
-    imageUrl: 'https://images.unsplash.com/photo-1651608671506-4d57dfd57ee5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb25mZXJlbmNlJTIwZWR1Y2F0aW9ufGVufDB8fHx8MTc1Mzc4NTk4OXww&ixlib=rb-4.1.0&q=80&w=1080',
-    description: 'Join education leaders from around the world to discuss the future of learning and international collaboration.',
-  },
-  {
-    slug: 'accreditation-standards-workshop',
-    title: 'Workshop on New Accreditation Standards',
-    date: '2024-09-20',
-    location: 'Online',
-    imageUrl: 'https://images.unsplash.com/photo-1651608671506-4d57dfd57ee5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb25mZXJlbmNlJTIwZWR1Y2F0aW9ufGVufDB8fHx8MTc1Mzc4NTk4OXww&ixlib=rb-4.1.0&q=80&w=1080',
-    description: 'A virtual workshop for institutes preparing for the new 2025 UKCAS accreditation standards.',
+    excerpt: 'A UKCAS quality review is more than a badge; it\'s a commitment to structured quality assurance and continuous improvement.',
+    content: '<p>UKCAS works with partner institutions through structured assessment, feedback and continuous improvement, alongside certification and online certificate verification services.</p><p>UKCAS Quality Review reflects assessment against the UKCAS private quality assurance framework only.</p>',
   },
 ];
 

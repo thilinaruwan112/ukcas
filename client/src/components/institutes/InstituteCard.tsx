@@ -1,3 +1,5 @@
+import { StatusLabel } from '@/components/StatusLabel';
+import { T } from '@/context/i18n-provider';
 
 
 import Link from 'next/link';
@@ -66,11 +68,11 @@ export default function InstituteCard({ institute }: { institute: ApiInstitute }
                     'bg-yellow-100 text-yellow-800 border-yellow-300': institute.accreditation_status === 'Conditional',
                 })}
              >
-                {institute.accreditation_status}
+                <StatusLabel status={institute.accreditation_status} />
             </Badge>
             <Button asChild variant="outline" size="sm">
                 <Link href={`/institutes/${institute.slug}`}>
-                    View Details
+                    <T k="Directory.details" />
                 </Link>
             </Button>
         </div>

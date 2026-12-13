@@ -8,10 +8,10 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Blog - UKCAS Insights',
-  description: 'Stay informed with the latest news, trends, and discussions in higher education and accreditation from the experts at UKCAS.',
+  description: 'Stay informed with the latest news, trends, and updates on educational quality assurance and UKCAS services.',
   openGraph: {
     title: 'Blog - UKCAS Insights',
-    description: 'Stay informed with the latest news, trends, and discussions in higher education and accreditation from the experts at UKCAS.',
+    description: 'Stay informed with the latest news, trends, and updates on educational quality assurance and UKCAS services.',
   },
 };
 
@@ -25,7 +25,7 @@ export default function BlogPage() {
           </span>
           <h1 className="text-3xl md:text-5xl font-bold font-headline tracking-tight">UKCAS Insights</h1>
           <p className="text-base md:text-lg text-muted-foreground">
-            Stay informed with the latest news, trends, and discussions in higher education and accreditation.
+            Stay informed with the latest news, trends, and updates on educational quality assurance and UKCAS services.
           </p>
         </div>
 

@@ -1,4 +1,6 @@
 'use client';
+import { T, useI18n } from '@/context/i18n-provider';
+import { StatusLabel } from '@/components/StatusLabel';
 
 import { useState, useEffect } from "react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -18,6 +20,7 @@ interface VerificationResult {
 
 export function VerifyCertificatePageClient() {
   const searchParams = useSearchParams();
+  const { t } = useI18n();
   const initialCertId = searchParams.get('id');
 
   const [certificateId, setCertificateId] = useState(initialCertId || "");
@@ -28,7 +31,7 @@ export function VerifyCertificatePageClient() {
   const handleVerify = async (e?: React.FormEvent) => {
     if (e) e.preventDefault();
     if (!certificateId.trim()) {
-      setError("Please enter a Certificate ID.");
+      setError(t('Verify.enterId'));
       return;
     }
 
@@ -71,11 +74,11 @@ export function VerifyCertificatePageClient() {
         <div className="text-center space-y-3 max-w-xl">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-primary/10 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-primary">
             <ShieldCheck className="h-3.5 w-3.5" />
-            Official Registry
+            <T k="Verify.eyebrow" />
           </span>
-          <h1 className="text-3xl md:text-5xl font-bold font-headline tracking-tight">Verify a Certificate</h1>
+          <h1 className="text-3xl md:text-5xl font-bold font-headline tracking-tight"><T k="Verify.title" /></h1>
           <p className="text-muted-foreground">
-            Enter the unique certificate ID to instantly verify the authenticity of a UKCAS-endorsed qualification.
+            <T k="Verify.intro" />
           </p>
         </div>
 
@@ -88,7 +91,7 @@ export function VerifyCertificatePageClient() {
                   <label htmlFor="certificateId" className="sr-only">Certificate ID</label>
                   <Input
                     id="certificateId"
-                    placeholder="Enter 6-digit Certificate ID"
+                    placeholder={t('Verify.placeholder')}
                     className="h-12 pl-11 text-base font-mono tracking-wider"
                     value={certificateId}
                     onChange={(e) => setCertificateId(e.target.value)}
@@ -100,10 +103,10 @@ export function VerifyCertificatePageClient() {
                   {isLoading ? (
                     <>
                       <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                      Verifying...
+                      {t('Verify.verifying')}
                     </>
                   ) : (
-                    'Verify'
+                    t('Verify.button')
                   )}
                 </Button>
               </div>
@@ -117,7 +120,7 @@ export function VerifyCertificatePageClient() {
               <div className="flex h-12 w-12 items-center justify-center rounded-full bg-destructive/10 text-destructive mb-2">
                 <XCircle className="h-7 w-7" />
               </div>
-              <CardTitle className="text-2xl font-headline">Verification Failed</CardTitle>
+              <CardTitle className="text-2xl font-headline"><T k="Verify.failed" /></CardTitle>
             </CardHeader>
             <CardContent className="text-center text-sm font-medium text-muted-foreground pb-6">
               <p>{error}</p>
@@ -132,41 +135,52 @@ export function VerifyCertificatePageClient() {
                 <CheckCircle className="h-7 w-7" />
               </div>
               <CardTitle className="text-2xl font-headline text-emerald-700 dark:text-emerald-400">
-                Certificate Verified
+                <T k="Verify.verified" />
               </CardTitle>
-              <CardDescription>This credential is authentic and registered with UKCAS.</CardDescription>
+              <CardDescription><T k="Verify.verifiedDesc" /></CardDescription>
             </CardHeader>
             <CardContent className="p-6 grid gap-5 text-sm">
               <div className="flex flex-col space-y-1 text-center border-b pb-4">
-                <span className="text-xs uppercase tracking-wider text-muted-foreground">Awarded To</span>
+                <span className="text-xs uppercase tracking-wider text-muted-foreground"><T k="Verify.awardedTo" /></span>
                 <span className="font-bold text-2xl font-headline text-foreground">{result.certificate.name}</span>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <InfoItem icon={<FileSearch size={15} />} label="Certificate ID" value={result.certificate.certificate_id.toString()} mono />
-                <InfoItem icon={<Calendar size={15} />} label="Issue Date" value={new Date(result.certificate.created_at).toLocaleDateString('en-GB')} />
+                <InfoItem icon={<FileSearch size={15} />} label={t('Verify.certId')} value={result.certificate.certificate_id.toString()} mono />
+                <InfoItem icon={<Calendar size={15} />} label={t('Verify.issueDate')} value={new Date(result.certificate.created_at).toLocaleDateString('en-GB')} />
               </div>
 
-              <InfoItem icon={<BookIcon size={15} />} label="Qualification / Course" value={result.course.course_name} />
+              <InfoItem icon={<BookIcon size={15} />} label={t('Verify.course')} value={result.course.course_name} />
 
               <Separator />
 
               <div className="flex flex-col space-y-1 text-center">
-                <span className="text-muted-foreground text-xs uppercase tracking-wider">Issuing Training Partner</span>
+                <span className="text-muted-foreground text-xs uppercase tracking-wider"><T k="Verify.partner" /></span>
                 <span className="font-semibold text-lg">{result.institute.name}</span>
               </div>
 
               <div className="flex justify-between items-center bg-muted/60 border p-3.5 rounded-xl">
                 <span className="text-muted-foreground font-medium flex items-center gap-2">
-                  <Building size={16} /> Accreditation Status
+                  <Building size={16} /> <T k="Verify.status" />
                 </span>
                 <Badge variant={result.institute.accreditation_status === 'Accredited' ? 'default' : 'secondary'}>
-                  {result.institute.accreditation_status}
+                  <StatusLabel status={result.institute.accreditation_status} />
                 </Badge>
               </div>
             </CardContent>
           </Card>
         )}
+
+        <div className="w-full max-w-2xl rounded-xl border bg-muted/30 p-5 text-sm text-muted-foreground space-y-2">
+          <p className="font-semibold text-foreground"><T k="Verify.infoTitle" /></p>
+          <p>
+            <T k="Verify.info1" />
+          </p>
+          <p>
+            <T k="Verify.info2" />{' '}
+            <a href="mailto:info@ukcas.co.uk" className="text-primary underline underline-offset-4">info@ukcas.co.uk</a>.
+          </p>
+        </div>
       </div>
     </div>
   );

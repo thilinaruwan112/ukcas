@@ -242,7 +242,7 @@ export async function generateCertificatePdf(params: {
     thickness: 1.2,
     color: rgb(0, 0, 0),
   });
-  page.drawText('Director of Accreditation', {
+  page.drawText('Authorised Signatory', {
     x: 72,
     y: 154,
     size: 10,
@@ -256,6 +256,16 @@ export async function generateCertificatePdf(params: {
     font: timesRoman,
     color: rgb(0, 0, 0),
   });
+  page.drawText(
+    'UKCAS educational certificate issued under the UKCAS certification framework.',
+    {
+      x: 72,
+      y: 124,
+      size: 7.5,
+      font: helvetica,
+      color: rgb(0.3, 0.32, 0.36),
+    }
+  );
 
   const qrBuffer = await QRCode.toBuffer(verificationUrl, {
     errorCorrectionLevel: 'H',

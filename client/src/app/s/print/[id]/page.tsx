@@ -240,8 +240,9 @@ export default function PrintCertificatePage() {
                                     />
                                 </div>
                                 <div className="border-t-2 border-black w-52 pt-2 text-sm">
-                                    <p className="font-bold">Director of Accreditation</p>
+                                    <p className="font-bold">Authorised Signatory</p>
                                     <p>United Kingdom College of Advanced Studies</p>
+                                    <p className="text-[9px] text-gray-600 pt-1 max-w-xs">UKCAS educational certificate issued under the UKCAS certification framework.</p>
                                 </div>
                             </div>
                             {qrCodeUrl && (

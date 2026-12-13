@@ -147,7 +147,7 @@ export function EmailCertificateDialog({
 
       toast({
         title: 'Certificate Emailed',
-        description: result.message || `Official certificate PDF sent to ${trimmedEmail}.`,
+        description: result.message || `UKCAS certificate PDF sent to ${trimmedEmail}.`,
       });
       setConfirmOpen(false);
       onOpenChange(false);
@@ -293,7 +293,7 @@ export function EmailCertificateDialog({
             <AlertDialogDescription asChild>
               <div className="space-y-3 text-sm text-muted-foreground pt-1">
                 <p>
-                  Please verify that the email address below belongs to the student before sending the official certificate PDF:
+                  Please verify that the email address below belongs to the student before sending the UKCAS certificate PDF:
                 </p>
                 <div className="rounded-lg border bg-muted/50 p-3 space-y-1 text-foreground">
                   <p className="font-semibold break-all">{email.trim()}</p>
