@@ -121,7 +121,7 @@ export default function PrintAccreditationLetterPage() {
                 <div className="letter-container print-container relative w-[210mm] h-[297mm] bg-white shadow-lg print:shadow-none p-[50px] font-body text-black flex flex-col">
                     <div className="absolute inset-0 z-0 opacity-80">
                         <Image 
-                            src="https://content-provider.payshia.com/ukcas/institutes/1/docs/ukcas-letter-head.jpg" 
+                            src="/images/brand/letterhead.jpg" 
                             alt="Letterhead" 
                             fill
                             objectFit="cover"
@@ -154,7 +154,7 @@ export default function PrintAccreditationLetterPage() {
                             <p>Yours faithfully,</p>
                             <div className="relative h-16 w-48 mt-2">
                                 <Image 
-                                    src="https://content-provider.payshia.com/ukcas/institutes/1/docs/sign-updated.png" 
+                                    src="/images/brand/signature.jpg" 
                                     alt="Signature"
                                     layout="fill"
                                     objectFit="contain"

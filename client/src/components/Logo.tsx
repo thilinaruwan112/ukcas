@@ -7,7 +7,7 @@ export function Logo({ className, variant }: { className?: string, variant?: 'de
   return (
     <Link href="/" className={cn('flex items-center space-x-2', className)}>
         <Image 
-            src="https://content-provider.pharmacollege.lk/ukcas/logo-long-1.png" 
+            src="/images/brand/logo-long.png" 
             alt="UKCAS Logo" 
             width={140} 
             height={40} 

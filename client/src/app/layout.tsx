@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     description: 'United Kingdom College of Advanced Studies (UKCAS) is a UK-registered educational services company providing quality assurance, institutional quality review, certification and certificate verification services to education and training providers.',
     images: [
       {
-        url: 'https://content-provider.pharmacollege.lk/ukcas/og-image.png',
+        url: '/images/brand/logo-long.png',
         width: 1200,
         height: 630,
         alt: 'UKCAS Logo',
@@ -51,24 +51,24 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'UKCAS - Educational Quality Assurance & Certification Services',
     description: 'United Kingdom College of Advanced Studies (UKCAS) is a UK-registered educational services company providing quality assurance, institutional quality review, certification and certificate verification services to education and training providers.',
-    images: ['https://content-provider.pharmacollege.lk/ukcas/og-image.png'],
+    images: ['/images/brand/logo-long.png'],
   },
   icons: {
     icon: [
-        { url: 'https://content-provider.pharmacollege.lk/ukcas/favicon.ico', type: 'image/x-icon', sizes: 'any' },
-        { url: 'https://content-provider.pharmacollege.lk/ukcas/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
-        { url: 'https://content-provider.pharmacollege.lk/ukcas/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
+        { url: '/images/brand/favicon.ico', type: 'image/x-icon', sizes: 'any' },
+        { url: '/images/brand/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
+        { url: '/images/brand/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
     ],
-    apple: 'https://content-provider.pharmacollege.lk/ukcas/apple-touch-icon.png',
+    apple: '/images/brand/apple-touch-icon.png',
     other: [
         {
             rel: 'icon',
-            url: 'https://content-provider.pharmacollege.lk/ukcas/android-chrome-192x192.png',
+            url: '/images/brand/android-chrome-192x192.png',
             sizes: '192x192'
         },
         {
             rel: 'icon',
-            url: 'https://content-provider.pharmacollege.lk/ukcas/android-chrome-512x512.png',
+            url: '/images/brand/android-chrome-512x512.png',
             sizes: '512x512'
         }
     ]

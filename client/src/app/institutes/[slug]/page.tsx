@@ -56,13 +56,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
           url: imageUrl,
           alt: `${institute.name} Image`,
         },
-      ] : [{ url: 'https://content-provider.pharmacollege.lk/ukcas/logo-long-1.png' }],
+      ] : [{ url: '/images/brand/logo-long.png' }],
     },
      twitter: {
       card: 'summary_large_image',
       title: `${institute.name} | UKCAS Partner Directory`,
       description: description,
-      images: imageUrl ? [imageUrl] : ['https://content-provider.pharmacollege.lk/ukcas/logo-long-1.png'],
+      images: imageUrl ? [imageUrl] : ['/images/brand/logo-long.png'],
     }
   }
 }

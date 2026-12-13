@@ -48,7 +48,7 @@ export default function Preloader() {
     >
       <div className="animate-pulse">
         <Image
-          src="https://content-provider.pharmacollege.lk/ukcas/logo-long-1.png"
+          src="/images/brand/logo-long.png"
           alt="UKCAS Logo"
           width={240}
           height={68}
