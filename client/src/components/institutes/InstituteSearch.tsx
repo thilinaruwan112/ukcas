@@ -1,6 +1,5 @@
-
 'use client';
-
+import { T, useI18n } from '@/context/i18n-provider';
 import { useState, useEffect } from 'react';
 import { Input } from "@/components/ui/input";
 import { Loader2, Search } from "lucide-react";
@@ -41,6 +40,7 @@ function InstituteListItem({ institute }: { institute: ApiInstitute }) {
 }
 
 export default function InstituteSearch() {
+  const { t } = useI18n();
   const [allInstitutes, setAllInstitutes] = useState<ApiInstitute[]>([]);
   const [searchTerm, setSearchTerm] = useState('');
   const [loading, setLoading] = useState(false);
@@ -105,11 +105,11 @@ export default function InstituteSearch() {
       <div className="container relative mx-auto px-4 md:px-6">
         <div className="text-center space-y-3 mb-12 max-w-2xl mx-auto">
           <span className="inline-block rounded-full bg-primary/10 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-primary">
-            Partner Directory
+            <T k="Directory.eyebrow" />
           </span>
-          <h1 className="text-3xl md:text-5xl font-bold font-headline tracking-tight">UKCAS Partner Directory</h1>
+          <h1 className="text-3xl md:text-5xl font-bold font-headline tracking-tight"><T k="Directory.title" /></h1>
           <p className="text-base md:text-lg text-muted-foreground">
-            Education and training providers that have completed a UKCAS quality review under the UKCAS private quality assurance framework.
+            <T k="Directory.intro" />
           </p>
         </div>
 
@@ -117,7 +117,7 @@ export default function InstituteSearch() {
             <div className="relative">
                 <Search className="absolute left-4 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
                 <Input
-                    placeholder="Search by institute name (min. 2 characters)..."
+                    placeholder={t('Directory.search')}
                     className="pl-12 h-14 text-base rounded-2xl shadow-lg border-border/80 bg-card"
                     value={searchTerm}
                     onChange={(e) => setSearchTerm(e.target.value)}
@@ -132,7 +132,7 @@ export default function InstituteSearch() {
 
                         {error && (
                             <div className="text-center text-destructive p-4">
-                                <p>Failed to load results.</p>
+                                <p><T k="Directory.failed" /></p>
                             </div>
                         )}
 
@@ -146,8 +146,8 @@ export default function InstituteSearch() {
                                     </div>
                                 ) : (
                                     <div className="text-center text-muted-foreground p-8">
-                                        <h3 className="font-semibold">No Institutes Found</h3>
-                                        <p className="text-sm">Your search for "{searchTerm}" did not match any institutes.</p>
+                                        <h3 className="font-semibold"><T k="Directory.none" /></h3>
+                                        <p className="text-sm"><T k="Directory.noneText" /></p>
                                     </div>
                                 )}
                             </>

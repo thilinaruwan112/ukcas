@@ -1,20 +1,316 @@
 {
   "Header": {
     "home": "Home",
-    "services": "Our Services",
-    "blog": "Blog",
-    "events": "Events",
-    "verify": "Verify Certificate",
     "about": "About Us",
+    "services": "Our Services",
+    "partnerships": "Partnerships",
+    "directory": "Partner Directory",
+    "verify": "Verify Certificate",
+    "blog": "Blog",
     "login": "Login",
     "register": "Become a Partner",
-    "partnerships": "Partnerships"
+    "tagline": "Educational Quality Assurance & Certification Services",
+    "location": "London, United Kingdom"
   },
   "Hero": {
+    "badge": "UK-registered company • Educational Quality Assurance & Certification Services",
     "title": "Supporting Quality. Empowering Education.",
     "subtitle": "United Kingdom College of Advanced Studies (UKCAS) is a UK-registered educational services company supporting education and training providers through quality assurance, institutional quality review, academic collaboration and certification services.",
     "button1": "Become a Partner",
-    "button2": "Partner Directory"
+    "button2": "Verify a Certificate",
+    "verifyPlaceholder": "Enter certificate reference number...",
+    "verifyButton": "Verify Certificate",
+    "cardTitle": "Verifiable Records",
+    "cardText": "QR-linked UKCAS certificate records"
+  },
+  "Features": {
+    "eyebrow": "Our Services",
+    "title": "Quality-Focused Educational Services",
+    "subtitle": "Supporting education and training providers through quality assurance, certification and collaboration.",
+    "items": [
+      {
+        "title": "Institutional Quality Review",
+        "desc": "Institutional quality review through the UKCAS private quality assurance framework."
+      },
+      {
+        "title": "Certification Services",
+        "desc": "Certificate issuance and management solutions for eligible programmes delivered by partner institutions."
+      },
+      {
+        "title": "Certificate Verification",
+        "desc": "Online verification of certificates recorded within the UKCAS system."
+      },
+      {
+        "title": "Educational Consultancy",
+        "desc": "Practical guidance to support institutional development and educational quality improvement."
+      },
+      {
+        "title": "Curriculum Review",
+        "desc": "Support for programme development, learning outcomes and assessment practices."
+      },
+      {
+        "title": "Institutional Partnerships",
+        "desc": "Collaborative opportunities for education and training providers."
+      }
+    ]
+  },
+  "Counters": {
+    "items": [
+      {
+        "value": "Review",
+        "label": "Institutional Quality Review"
+      },
+      {
+        "value": "Certify",
+        "label": "Partner Certification"
+      },
+      {
+        "value": "24/7",
+        "label": "Online Certificate Verification"
+      },
+      {
+        "value": "UKCAS",
+        "label": "Private Quality Framework"
+      }
+    ]
+  },
+  "Why": {
+    "eyebrow": "Why UKCAS",
+    "title": "Why Choose UKCAS?",
+    "subtitle": "Build trust and strengthen quality through a clear, documented and collaborative approach.",
+    "items": [
+      {
+        "title": "Structured Quality Framework",
+        "desc": "A defined approach to institutional evaluation and continuous improvement."
+      },
+      {
+        "title": "Transparent Processes",
+        "desc": "Clear assessment criteria, partnership requirements and certification procedures."
+      },
+      {
+        "title": "Digital Solutions",
+        "desc": "Online tools for student records, certificate management and verification."
+      },
+      {
+        "title": "Collaborative Growth",
+        "desc": "Working with education providers to support responsible and sustainable development."
+      }
+    ]
+  },
+  "Cta": {
+    "badge": "Become a UKCAS Partner",
+    "title": "Build Trust. Strengthen Quality. Grow Together.",
+    "text": "Strengthen your institution's quality practices and explore opportunities for educational collaboration.",
+    "button1": "Apply for Partnership",
+    "button2": "Verify a Certificate"
+  },
+  "Featured": {
+    "title": "Featured Partners",
+    "subtitle": "Selected education and training providers that have completed a UKCAS quality review.",
+    "button": "View Partner Directory"
+  },
+  "Footer": {
+    "about": "UNITED KINGDOM COLLEGE OF ADVANCED STUDIES LTD. Educational Quality Assurance, Institutional Partnerships & Certification Services.",
+    "quickLinks": "Quick Links",
+    "forInstitutes": "For Institutes",
+    "contact": "Contact Us",
+    "aboutUs": "About Us",
+    "services": "Our Services",
+    "qualityReview": "Institutional Quality Review",
+    "certification": "Certification Services",
+    "directory": "UKCAS Partner Directory",
+    "blog": "Blog",
+    "partner": "Become a Partner",
+    "apply": "Apply for Quality Review",
+    "portal": "Institute & Admin Portal",
+    "verify": "Certificate Verification",
+    "registeredOffice": "Registered Office:",
+    "statement": "UKCAS provides quality assurance, certification and partnership services under its own quality framework.",
+    "legal": "United Kingdom College of Advanced Studies Ltd. Registered in England and Wales, company no. 16348189. UKPRN 10099298.",
+    "motto": "Quality • Integrity • Collaboration"
+  },
+  "About": {
+    "eyebrow": "About UKCAS",
+    "title": "About UKCAS",
+    "tagline": "Supporting Quality. Empowering Education.",
+    "whoWeAre": "Who We Are",
+    "heading": "A UK-Registered Educational Services Company",
+    "p1": "United Kingdom College of Advanced Studies Ltd (UKCAS) is a UK-registered private company providing educational support, quality assurance, certification and institutional partnership services.",
+    "p2": "We work with education and training providers to support programme development, institutional improvement and responsible certification practices.",
+    "p3": "We aim to help institutions strengthen their operations while maintaining clear and accurate information for learners and other stakeholders.",
+    "pillars": [
+      {
+        "title": "Our Vision",
+        "desc": "To contribute to the development of quality education through integrity, collaboration and continuous improvement."
+      },
+      {
+        "title": "Our Mission",
+        "desc": "To support education providers through structured evaluation, practical guidance, educational partnerships and transparent certification services."
+      },
+      {
+        "title": "Our Approach",
+        "desc": "UKCAS promotes responsible educational practices through its own quality assurance framework, institutional assessment criteria and partnership procedures."
+      }
+    ],
+    "valuesTitle": "Our Core Values",
+    "values": [
+      "Integrity",
+      "Quality",
+      "Transparency",
+      "Collaboration",
+      "Continuous Improvement"
+    ]
+  },
+  "Services": {
+    "eyebrow": "What We Offer",
+    "title": "Our Services",
+    "subtitle": "Supporting education providers through quality-focused solutions.",
+    "items": [
+      {
+        "title": "01. Institutional Quality Review",
+        "desc": "Quality review of education and training providers against the UKCAS private quality assurance framework."
+      },
+      {
+        "title": "02. Programme Endorsement",
+        "desc": "Review of selected training programmes, including their learning outcomes, course structure, delivery methods and assessment practices."
+      },
+      {
+        "title": "03. Certification Services",
+        "desc": "Certificate issuance and management for eligible non-regulated learning programmes, subject to agreed partnership requirements and documented learner achievement."
+      },
+      {
+        "title": "04. Certificate Verification",
+        "desc": "Online verification of certificate records maintained within the UKCAS system."
+      },
+      {
+        "title": "05. Educational Consultancy",
+        "desc": "Support for institutional development, academic administration and educational quality improvement."
+      },
+      {
+        "title": "06. Curriculum Development",
+        "desc": "Guidance on course structure, learning materials, assessment methods and programme improvement."
+      },
+      {
+        "title": "07. Institutional Partnerships",
+        "desc": "Collaboration with education and training providers to develop mutually agreed educational initiatives."
+      },
+      {
+        "title": "08. Digital Student Management",
+        "desc": "Online solutions supporting student registration, academic records and certificate administration."
+      }
+    ]
+  },
+  "QualityReview": {
+    "eyebrow": "A Structured Approach to Educational Quality",
+    "title": "UKCAS Institutional Quality Review",
+    "intro": "UKCAS Institutional Quality Review is a private quality assurance service designed to support education and training providers in reviewing and improving their educational practices.",
+    "areasTitle": "Assessment Areas",
+    "areas": [
+      "Institutional governance and administration",
+      "Curriculum and programme structure",
+      "Teaching and learning practices",
+      "Academic staff and resources",
+      "Student support services",
+      "Assessment and certification procedures",
+      "Quality assurance and continuous improvement"
+    ],
+    "processTitle": "Review Process",
+    "steps": [
+      "Submit an application.",
+      "Provide supporting institutional documents.",
+      "Undergo a quality assessment.",
+      "Receive assessment feedback.",
+      "Receive UKCAS partner quality confirmation upon meeting the applicable UKCAS criteria.",
+      "Maintain quality standards through periodic review."
+    ],
+    "scopeTitle": "Scope of Quality Review",
+    "scope": "UKCAS Quality Review reflects an institution's assessment against the UKCAS private quality assurance framework. Recognition of an institution or its programmes by other bodies is determined by those bodies.",
+    "apply": "Apply for Quality Review"
+  },
+  "Certification": {
+    "eyebrow": "Supporting Transparent and Verifiable Learning Records",
+    "title": "Certification Services",
+    "intro": "UKCAS provides certification services for eligible educational and training programmes delivered through approved partnership arrangements.",
+    "p1": "Certificates may be issued to learners who have successfully fulfilled the relevant programme requirements, subject to verified records and agreed certification procedures.",
+    "solutionsTitle": "Our Certification Solutions",
+    "solutions": [
+      "Certificate of Completion",
+      "Certificate of Achievement",
+      "Certificate of Participation",
+      "Joint Certification",
+      "Digital Certificate Verification"
+    ],
+    "each": "Each certificate identifies the relevant programme, learner and issuing organisation.",
+    "noticeTitle": "Important Information",
+    "n1": "Certificates are issued under the UKCAS certification framework and record the learner's completion of the relevant programme.",
+    "n2": "Acceptance for employment, further education or professional purposes is determined by the relevant receiving organisation or regulatory authority.",
+    "partner": "Become a Partner",
+    "verify": "Verify a Certificate"
+  },
+  "Partnerships": {
+    "eyebrow": "Working Together for Educational Development",
+    "title": "Become a UKCAS Partner",
+    "intro": "UKCAS welcomes applications from education and training providers seeking quality assurance support, certification services and institutional collaboration.",
+    "oppTitle": "Partnership Opportunities",
+    "opps": [
+      "Institutional quality review",
+      "Programme review and endorsement",
+      "Joint certification arrangements",
+      "Student record management",
+      "Online certificate verification",
+      "Educational development support"
+    ],
+    "whoTitle": "Who Can Apply?",
+    "who1": "Training institutes, private colleges, professional development providers and other eligible educational organisations.",
+    "who2": "All applications are subject to document review, assessment and applicable partnership requirements.",
+    "apply": "Apply for Partnership",
+    "contact": "Contact Us"
+  },
+  "Verify": {
+    "eyebrow": "UKCAS Certificate Records",
+    "title": "Verify a Certificate",
+    "intro": "Verify certificate records issued or registered through the UKCAS certification system. Enter the unique certificate reference number to check the available certificate details.",
+    "placeholder": "Enter certificate reference number",
+    "button": "Verify",
+    "verifying": "Verifying...",
+    "enterId": "Please enter a Certificate ID.",
+    "failed": "Verification Failed",
+    "verified": "Certificate Verified",
+    "verifiedDesc": "A matching certificate record was found in the UKCAS system.",
+    "awardedTo": "Awarded To",
+    "certId": "Certificate ID",
+    "issueDate": "Issue Date",
+    "course": "Course",
+    "partner": "Issuing Training Partner",
+    "status": "Partner Status",
+    "infoTitle": "Important Information",
+    "info1": "Successful verification confirms that a matching certificate record exists within the UKCAS system. Acceptance of a certificate for employment, further study or professional purposes is determined by the receiving organisation.",
+    "info2": "For further assistance, contact"
+  },
+  "Directory": {
+    "eyebrow": "Partner Directory",
+    "title": "UKCAS Partner Directory",
+    "intro": "Education and training providers that have completed a UKCAS quality review under the UKCAS private quality assurance framework.",
+    "search": "Search by institute name (min. 2 characters)...",
+    "failed": "Failed to load results.",
+    "none": "No Institutes Found",
+    "noneText": "No institutes matched your search.",
+    "details": "View Details"
+  },
+  "Registration": {
+    "title": "Partner Quality Review Application",
+    "desc": "Complete the form below to begin the UKCAS quality review process.",
+    "notice": "UKCAS Quality Review reflects assessment against the UKCAS private quality assurance framework. Recognition of an institution or its programmes by other bodies is determined by those bodies."
+  },
+  "Status": {
+    "Accredited": "Quality Reviewed Partner",
+    "Conditional": "Conditional Partner",
+    "Pending": "Review Pending",
+    "Rejected": "Not Approved"
+  },
+  "Language": {
+    "title": "Select Your Language",
+    "desc": "Choose your preferred language for the website."
   },
   "Login": {
     "portalLogin": "Portal Login",

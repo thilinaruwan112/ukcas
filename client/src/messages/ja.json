@@ -1,33 +1,329 @@
 {
   "Header": {
-    "home": "Home",
-    "services": "Our Services",
-    "blog": "Blog",
-    "events": "Events",
-    "verify": "Verify Certificate",
-    "about": "About Us",
-    "login": "Login",
-    "register": "Become a Partner",
-    "partnerships": "Partnerships"
+    "home": "ホーム",
+    "about": "UKCASについて",
+    "services": "サービス",
+    "partnerships": "パートナーシップ",
+    "directory": "パートナー一覧",
+    "verify": "証明書の確認",
+    "blog": "ブログ",
+    "login": "ログイン",
+    "register": "パートナーになる",
+    "tagline": "教育の品質保証・証明書サービス",
+    "location": "英国ロンドン"
   },
   "Hero": {
-    "title": "Supporting Quality. Empowering Education.",
-    "subtitle": "United Kingdom College of Advanced Studies (UKCAS) is a UK-registered educational services company supporting education and training providers through quality assurance, institutional quality review, academic collaboration and certification services.",
-    "button1": "Become a Partner",
-    "button2": "Partner Directory"
+    "badge": "英国登録企業 • 教育の品質保証・証明書サービス",
+    "title": "品質を支え、教育に力を。",
+    "subtitle": "United Kingdom College of Advanced Studies（UKCAS）は英国で登録された教育サービス企業です。品質保証、機関品質レビュー、学術連携、証明書サービスを通じて教育・研修機関を支援しています。",
+    "button1": "パートナーになる",
+    "button2": "証明書を確認する",
+    "verifyPlaceholder": "証明書番号を入力してください...",
+    "verifyButton": "証明書を確認",
+    "cardTitle": "確認可能な記録",
+    "cardText": "QRコードで照会できるUKCAS証明書記録"
+  },
+  "Features": {
+    "eyebrow": "サービス",
+    "title": "品質を重視した教育サービス",
+    "subtitle": "品質保証、証明書発行、連携を通じて教育・研修機関を支援します。",
+    "items": [
+      {
+        "title": "機関品質レビュー",
+        "desc": "UKCAS独自の品質保証フレームワークに基づく機関品質レビュー。"
+      },
+      {
+        "title": "証明書サービス",
+        "desc": "パートナー機関が提供する対象プログラムのための証明書発行・管理ソリューション。"
+      },
+      {
+        "title": "証明書の確認",
+        "desc": "UKCASシステムに記録された証明書のオンライン確認。"
+      },
+      {
+        "title": "教育コンサルティング",
+        "desc": "機関の発展と教育の質の向上を支える実践的な助言。"
+      },
+      {
+        "title": "カリキュラムレビュー",
+        "desc": "プログラム開発、学習成果、評価方法に関する支援。"
+      },
+      {
+        "title": "機関パートナーシップ",
+        "desc": "教育・研修機関との連携の機会。"
+      }
+    ]
+  },
+  "Counters": {
+    "items": [
+      {
+        "value": "レビュー",
+        "label": "機関品質レビュー"
+      },
+      {
+        "value": "証明書",
+        "label": "パートナー証明書発行"
+      },
+      {
+        "value": "24/7",
+        "label": "オンライン証明書確認"
+      },
+      {
+        "value": "UKCAS",
+        "label": "独自の品質フレームワーク"
+      }
+    ]
+  },
+  "Why": {
+    "eyebrow": "UKCASを選ぶ理由",
+    "title": "UKCASが選ばれる理由",
+    "subtitle": "明確で文書化された協働的なアプローチにより、信頼を築き品質を高めます。",
+    "items": [
+      {
+        "title": "体系的な品質フレームワーク",
+        "desc": "機関評価と継続的改善のための明確なアプローチ。"
+      },
+      {
+        "title": "透明性のあるプロセス",
+        "desc": "明確な評価基準、パートナー要件、証明書発行手続き。"
+      },
+      {
+        "title": "デジタルソリューション",
+        "desc": "学生記録、証明書管理、確認のためのオンラインツール。"
+      },
+      {
+        "title": "協働による成長",
+        "desc": "教育機関と協力し、責任ある持続可能な発展を支援します。"
+      }
+    ]
+  },
+  "Cta": {
+    "badge": "UKCASパートナーになる",
+    "title": "信頼を築き、品質を高め、共に成長する。",
+    "text": "貴機関の品質向上の取り組みを強化し、教育連携の機会を広げましょう。",
+    "button1": "パートナー申請",
+    "button2": "証明書を確認する"
+  },
+  "Featured": {
+    "title": "注目のパートナー",
+    "subtitle": "UKCAS品質レビューを完了した教育・研修機関の一部をご紹介します。",
+    "button": "パートナー一覧を見る"
+  },
+  "Footer": {
+    "about": "UNITED KINGDOM COLLEGE OF ADVANCED STUDIES LTD. 教育の品質保証、機関パートナーシップ、証明書サービス。",
+    "quickLinks": "クイックリンク",
+    "forInstitutes": "教育機関の方へ",
+    "contact": "お問い合わせ",
+    "aboutUs": "UKCASについて",
+    "services": "サービス",
+    "qualityReview": "機関品質レビュー",
+    "certification": "証明書サービス",
+    "directory": "UKCASパートナー一覧",
+    "blog": "ブログ",
+    "partner": "パートナーになる",
+    "apply": "品質レビューに申し込む",
+    "portal": "機関・管理者ポータル",
+    "verify": "証明書の確認",
+    "registeredOffice": "登記上の事務所：",
+    "statement": "UKCASは独自の品質フレームワークのもとで、品質保証、証明書発行、パートナーシップのサービスを提供しています。",
+    "legal": "United Kingdom College of Advanced Studies Ltd. イングランド・ウェールズ登録、会社番号 16348189、UKPRN 10099298。",
+    "motto": "品質 • 誠実 • 協働"
+  },
+  "About": {
+    "eyebrow": "UKCASについて",
+    "title": "UKCASについて",
+    "tagline": "品質を支え、教育に力を。",
+    "whoWeAre": "私たちについて",
+    "heading": "英国登録の教育サービス企業",
+    "p1": "United Kingdom College of Advanced Studies Ltd（UKCAS）は、教育支援、品質保証、証明書発行、機関パートナーシップのサービスを提供する英国登録の民間企業です。",
+    "p2": "私たちは教育・研修機関と協力し、プログラム開発、機関の改善、責任ある証明書発行を支援しています。",
+    "p3": "学習者や関係者に明確で正確な情報を提供しながら、機関の運営強化を支援することを目指しています。",
+    "pillars": [
+      {
+        "title": "ビジョン",
+        "desc": "誠実さ、協働、継続的改善を通じて、質の高い教育の発展に貢献すること。"
+      },
+      {
+        "title": "ミッション",
+        "desc": "体系的な評価、実践的な助言、教育パートナーシップ、透明性のある証明書サービスを通じて教育機関を支援すること。"
+      },
+      {
+        "title": "アプローチ",
+        "desc": "UKCASは独自の品質保証フレームワーク、機関評価基準、パートナーシップ手続きを通じて、責任ある教育実践を推進します。"
+      }
+    ],
+    "valuesTitle": "コアバリュー",
+    "values": [
+      "誠実",
+      "品質",
+      "透明性",
+      "協働",
+      "継続的改善"
+    ]
+  },
+  "Services": {
+    "eyebrow": "提供内容",
+    "title": "サービス",
+    "subtitle": "品質を重視したソリューションで教育機関を支援します。",
+    "items": [
+      {
+        "title": "01. 機関品質レビュー",
+        "desc": "UKCAS独自の品質保証フレームワークに基づく教育・研修機関の品質レビュー。"
+      },
+      {
+        "title": "02. プログラム推薦",
+        "desc": "学習成果、コース構成、提供方法、評価方法を含む研修プログラムのレビュー。"
+      },
+      {
+        "title": "03. 証明書サービス",
+        "desc": "合意したパートナー要件と記録された学習成果に基づく、対象の非規制学習プログラムの証明書発行・管理。"
+      },
+      {
+        "title": "04. 証明書の確認",
+        "desc": "UKCASシステムで管理される証明書記録のオンライン確認。"
+      },
+      {
+        "title": "05. 教育コンサルティング",
+        "desc": "機関の発展、教務管理、教育の質の向上の支援。"
+      },
+      {
+        "title": "06. カリキュラム開発",
+        "desc": "コース構成、教材、評価方法、プログラム改善に関する助言。"
+      },
+      {
+        "title": "07. 機関パートナーシップ",
+        "desc": "相互に合意した教育の取り組みを進めるための教育・研修機関との連携。"
+      },
+      {
+        "title": "08. デジタル学生管理",
+        "desc": "学生登録、学業記録、証明書管理を支えるオンラインソリューション。"
+      }
+    ]
+  },
+  "QualityReview": {
+    "eyebrow": "教育の質への体系的なアプローチ",
+    "title": "UKCAS機関品質レビュー",
+    "intro": "UKCAS機関品質レビューは、教育・研修機関が自らの教育実践を見直し改善することを支援する民間の品質保証サービスです。",
+    "areasTitle": "評価領域",
+    "areas": [
+      "機関のガバナンスと運営",
+      "カリキュラムとプログラム構成",
+      "教育・学習の実践",
+      "教員とリソース",
+      "学生支援サービス",
+      "評価と証明書発行の手続き",
+      "品質保証と継続的改善"
+    ],
+    "processTitle": "レビューの流れ",
+    "steps": [
+      "申請書を提出します。",
+      "機関の関連書類を提出します。",
+      "品質評価を受けます。",
+      "評価結果のフィードバックを受け取ります。",
+      "UKCASの基準を満たすと、UKCASパートナー品質確認を受け取ります。",
+      "定期的なレビューを通じて品質基準を維持します。"
+    ],
+    "scopeTitle": "品質レビューの範囲",
+    "scope": "UKCAS品質レビューは、UKCAS独自の品質保証フレームワークに照らした機関の評価を示すものです。他の団体による機関やプログラムの認定は、それぞれの団体が判断します。",
+    "apply": "品質レビューに申し込む"
+  },
+  "Certification": {
+    "eyebrow": "透明で確認可能な学習記録",
+    "title": "証明書サービス",
+    "intro": "UKCASは、承認されたパートナー契約を通じて提供される対象の教育・研修プログラムのための証明書サービスを提供しています。",
+    "p1": "証明書は、確認された記録と合意した手続きに基づき、プログラムの要件を満たした学習者に発行される場合があります。",
+    "solutionsTitle": "証明書の種類",
+    "solutions": [
+      "修了証明書",
+      "達成証明書",
+      "参加証明書",
+      "共同証明書",
+      "デジタル証明書確認"
+    ],
+    "each": "各証明書には、該当するプログラム、学習者、発行機関が記載されます。",
+    "noticeTitle": "重要なお知らせ",
+    "n1": "証明書はUKCASの証明書フレームワークに基づいて発行され、該当プログラムの修了を記録するものです。",
+    "n2": "就職、進学、職業上の目的での受け入れは、受け入れ先の機関または規制当局が判断します。",
+    "partner": "パートナーになる",
+    "verify": "証明書を確認する"
+  },
+  "Partnerships": {
+    "eyebrow": "教育の発展のために共に",
+    "title": "UKCASパートナーになる",
+    "intro": "UKCASは、品質保証の支援、証明書サービス、機関連携を求める教育・研修機関からの申請を歓迎します。",
+    "oppTitle": "パートナーシップの機会",
+    "opps": [
+      "機関品質レビュー",
+      "プログラムのレビューと推薦",
+      "共同証明書の発行",
+      "学生記録の管理",
+      "オンライン証明書確認",
+      "教育発展の支援"
+    ],
+    "whoTitle": "申請できる機関",
+    "who1": "研修機関、私立カレッジ、専門能力開発の提供者、その他の対象となる教育機関。",
+    "who2": "すべての申請は、書類審査、評価、適用されるパートナー要件の対象となります。",
+    "apply": "パートナー申請",
+    "contact": "お問い合わせ"
+  },
+  "Verify": {
+    "eyebrow": "UKCAS証明書記録",
+    "title": "証明書の確認",
+    "intro": "UKCASの証明書システムで発行または登録された証明書記録を確認できます。固有の証明書番号を入力して詳細をご確認ください。",
+    "placeholder": "証明書番号を入力",
+    "button": "確認",
+    "verifying": "確認中...",
+    "enterId": "証明書IDを入力してください。",
+    "failed": "確認できませんでした",
+    "verified": "証明書を確認しました",
+    "verifiedDesc": "UKCASシステムに一致する証明書記録が見つかりました。",
+    "awardedTo": "授与対象者",
+    "certId": "証明書ID",
+    "issueDate": "発行日",
+    "course": "コース",
+    "partner": "発行研修パートナー",
+    "status": "パートナーステータス",
+    "infoTitle": "重要なお知らせ",
+    "info1": "確認が成功した場合、UKCASシステムに一致する証明書記録が存在することを示します。就職、進学、職業上の目的での証明書の受け入れは、受け入れ先の機関が判断します。",
+    "info2": "詳しくはこちらまでお問い合わせください："
+  },
+  "Directory": {
+    "eyebrow": "パートナー一覧",
+    "title": "UKCASパートナー一覧",
+    "intro": "UKCAS独自の品質保証フレームワークに基づくUKCAS品質レビューを完了した教育・研修機関。",
+    "search": "機関名で検索（2文字以上）...",
+    "failed": "結果を読み込めませんでした。",
+    "none": "該当する機関が見つかりません",
+    "noneText": "検索条件に一致する機関はありません。",
+    "details": "詳細を見る"
+  },
+  "Registration": {
+    "title": "パートナー品質レビュー申請",
+    "desc": "以下のフォームに記入して、UKCAS品質レビューの手続きを開始してください。",
+    "notice": "UKCAS品質レビューは、UKCAS独自の品質保証フレームワークに照らした評価を示すものです。他の団体による機関やプログラムの認定は、それぞれの団体が判断します。"
+  },
+  "Status": {
+    "Accredited": "品質レビュー済みパートナー",
+    "Conditional": "条件付きパートナー",
+    "Pending": "レビュー待ち",
+    "Rejected": "不承認"
+  },
+  "Language": {
+    "title": "言語を選択",
+    "desc": "ウェブサイトの表示言語を選んでください。"
   },
   "Login": {
-    "portalLogin": "Portal Login",
-    "accessDashboard": "Access your dashboard.",
-    "institute": "Institute",
-    "admin": "Admin",
-    "instituteLogin": "Institute Login",
-    "instituteDescription": "Access your institute's dashboard to manage students and certificates.",
-    "adminLogin": "Admin Login",
-    "adminDescription": "Access the UKCAS administration panel.",
-    "emailLabel": "Email",
-    "passwordLabel": "Password",
-    "loginButtonInstitute": "Login to Institute Panel",
-    "loginButtonAdmin": "Login to Admin Panel"
+    "portalLogin": "ポータルログイン",
+    "accessDashboard": "ダッシュボードにアクセスします。",
+    "institute": "機関",
+    "admin": "管理者",
+    "instituteLogin": "機関ログイン",
+    "instituteDescription": "機関のダッシュボードで学生と証明書を管理します。",
+    "adminLogin": "管理者ログイン",
+    "adminDescription": "UKCAS管理パネルにアクセスします。",
+    "emailLabel": "メールアドレス",
+    "passwordLabel": "パスワード",
+    "loginButtonInstitute": "機関パネルにログイン",
+    "loginButtonAdmin": "管理パネルにログイン"
   }
 }

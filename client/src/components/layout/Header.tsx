@@ -20,7 +20,7 @@ export default function Header() {
     { href: '/about', label: t('Header.about') },
     { href: '/services', label: t('Header.services') },
     { href: '/partnerships', label: t('Header.partnerships') },
-    { href: '/institutes', label: 'Partner Directory' },
+    { href: '/institutes', label: t('Header.directory') },
     { href: '/verify-certificate', label: t('Header.verify') },
   ];
 
@@ -32,14 +32,14 @@ export default function Header() {
       <div className="hidden lg:block bg-slate-950 text-slate-300 text-xs border-b border-white/10">
         <div className="container mx-auto flex h-8 items-center justify-between px-4 md:px-6">
           <div className="flex items-center gap-4">
-            <span>Educational Quality Assurance &amp; Certification Services</span>
+            <span>{t('Header.tagline')}</span>
           </div>
           <div className="flex items-center gap-4 text-slate-300">
             <a href="mailto:info@ukcas.co.uk" className="hover:text-white transition-colors">
               info@ukcas.co.uk
             </a>
             <span className="text-slate-600">|</span>
-            <span>London, United Kingdom</span>
+            <span>{t('Header.location')}</span>
           </div>
         </div>
       </div>

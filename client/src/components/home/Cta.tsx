@@ -1,3 +1,4 @@
+import { T } from '@/context/i18n-provider';
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { ArrowRight, ShieldCheck } from "lucide-react";
@@ -13,18 +14,18 @@ export default function Cta() {
           <div className="relative mx-auto max-w-2xl space-y-6">
             <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3.5 py-1 text-xs font-medium text-amber-200">
               <ShieldCheck className="h-3.5 w-3.5 text-amber-400" />
-              <span>Become a UKCAS Partner</span>
+              <span><T k="Cta.badge" /></span>
             </div>
             <h2 className="text-3xl md:text-4xl font-bold font-headline tracking-tight">
-              Build Trust. Strengthen Quality. Grow Together.
+              <T k="Cta.title" />
             </h2>
             <p className="text-base md:text-lg text-slate-300 leading-relaxed">
-              Strengthen your institution&apos;s quality practices and explore opportunities for educational collaboration.
+              <T k="Cta.text" />
             </p>
             <div className="flex flex-col sm:flex-row justify-center gap-3 pt-2">
               <Button size="lg" asChild className="rounded-full px-7 h-12 text-base">
                 <Link href="/partnerships">
-                  Apply for Partnership
+                  <T k="Cta.button1" />
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
@@ -34,7 +35,7 @@ export default function Cta() {
                 asChild
                 className="rounded-full px-7 h-12 text-base border-white/25 bg-white/5 text-white hover:bg-white/15 hover:text-white"
               >
-                <Link href="/verify-certificate">Verify a Certificate</Link>
+                <Link href="/verify-certificate"><T k="Cta.button2" /></Link>
               </Button>
             </div>
           </div>

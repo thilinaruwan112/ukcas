@@ -14,7 +14,7 @@ export default function LanguageSwitcher() {
   const { locale, setLocale } = useI18n();
 
   return (
-    <Select onValueChange={setLocale} defaultValue={locale}>
+    <Select onValueChange={setLocale} value={locale}>
       <SelectTrigger className="w-auto gap-2">
         <Globe className="h-4 w-4" />
         <SelectValue placeholder="Language" />

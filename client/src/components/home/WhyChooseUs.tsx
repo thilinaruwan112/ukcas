@@ -1,28 +1,8 @@
+import { T } from '@/context/i18n-provider';
 import Image from "next/image";
 import { CheckCircle2 } from "lucide-react";
 
-const reasons = [
-  {
-    number: "01",
-    title: "Structured Quality Framework",
-    description: "A defined approach to institutional evaluation and continuous improvement.",
-  },
-  {
-    number: "02",
-    title: "Transparent Processes",
-    description: "Clear assessment criteria, partnership requirements and certification procedures.",
-  },
-  {
-    number: "03",
-    title: "Digital Solutions",
-    description: "Online tools for student records, certificate management and verification.",
-  },
-  {
-    number: "04",
-    title: "Collaborative Growth",
-    description: "Working with education providers to support responsible and sustainable development.",
-  },
-];
+const reasons = ["01", "02", "03", "04"];
 
 export default function WhyChooseUs() {
   return (
@@ -30,13 +10,13 @@ export default function WhyChooseUs() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center space-y-3 mb-14 max-w-2xl mx-auto">
           <span className="inline-block rounded-full bg-primary/10 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-primary">
-            Why UKCAS
+            <T k="Why.eyebrow" />
           </span>
           <h2 className="text-3xl md:text-4xl font-bold font-headline tracking-tight">
-            Why Choose UKCAS?
+            <T k="Why.title" />
           </h2>
           <p className="text-base md:text-lg text-muted-foreground">
-            Build trust and strengthen quality through a clear, documented and collaborative approach.
+            <T k="Why.subtitle" />
           </p>
         </div>
 
@@ -54,21 +34,21 @@ export default function WhyChooseUs() {
           </div>
 
           <div className="lg:col-span-6 space-y-5">
-            {reasons.map((reason) => (
+            {reasons.map((number, i) => (
               <div
-                key={reason.title}
+                key={number}
                 className="flex items-start gap-4 rounded-xl border border-border/70 bg-card p-6 shadow-sm transition-all duration-200 hover:border-primary/30 hover:shadow-md"
               >
                 <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary font-bold text-sm">
-                  {reason.number}
+                  {number}
                 </div>
                 <div className="space-y-1">
                   <h3 className="text-lg font-semibold flex items-center gap-2">
-                    {reason.title}
+                    <T k={`Why.items.${i}.title`} />
                     <CheckCircle2 className="h-4 w-4 text-primary" />
                   </h3>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    {reason.description}
+                    <T k={`Why.items.${i}.desc`} />
                   </p>
                 </div>
               </div>

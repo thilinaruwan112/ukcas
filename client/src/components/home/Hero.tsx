@@ -44,7 +44,7 @@ export default function Hero() {
           <div className="lg:col-span-7 space-y-7">
             <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-1.5 text-xs font-medium text-amber-200 backdrop-blur-sm">
               <ShieldCheck className="h-4 w-4 text-amber-400" />
-              <span>UK-registered company &bull; Educational Quality Assurance &amp; Certification Services</span>
+              <span>{t('Hero.badge')}</span>
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight font-headline leading-[1.1] text-white">
@@ -68,7 +68,7 @@ export default function Hero() {
                 className="rounded-full px-7 h-12 text-base border-white/25 bg-white/5 text-white hover:bg-white/15 hover:text-white"
                 asChild
               >
-                <Link href="/verify-certificate">Verify a Certificate</Link>
+                <Link href="/verify-certificate">{t('Hero.button2')}</Link>
               </Button>
             </div>
 
@@ -84,12 +84,12 @@ export default function Hero() {
                     type="text"
                     value={verifyId}
                     onChange={(e) => setVerifyId(e.target.value)}
-                    placeholder="Enter certificate reference number..."
+                    placeholder={t('Hero.verifyPlaceholder')}
                     className="h-11 border-0 bg-transparent pl-10 text-white placeholder:text-slate-300/80 focus-visible:ring-0 focus-visible:ring-offset-0"
                   />
                 </div>
                 <Button type="submit" variant="secondary" className="h-11 rounded-xl px-5 font-semibold shrink-0">
-                  Verify Certificate
+                  {t('Hero.verifyButton')}
                 </Button>
               </div>
             </form>
@@ -115,8 +115,8 @@ export default function Hero() {
                     <CheckCircle2 className="h-5 w-5" />
                   </div>
                   <div>
-                    <p className="text-sm font-semibold text-white">Verifiable Records</p>
-                    <p className="text-xs text-slate-400">QR-linked UKCAS certificate records</p>
+                    <p className="text-sm font-semibold text-white">{t('Hero.cardTitle')}</p>
+                    <p className="text-xs text-slate-400">{t('Hero.cardText')}</p>
                   </div>
                 </div>
               </div>

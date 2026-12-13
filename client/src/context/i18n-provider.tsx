@@ -1,6 +1,6 @@
 'use client';
 
-import React, { createContext, useState, useContext, ReactNode, useCallback } from 'react';
+import React, { createContext, useState, useContext, ReactNode, useCallback, useEffect } from 'react';
 import en from '@/messages/en.json';
 import ja from '@/messages/ja.json';
 import ru from '@/messages/ru.json';
@@ -17,7 +17,22 @@ type I18nContextType = {
 const I18nContext = createContext<I18nContextType | undefined>(undefined);
 
 export function I18nProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocale] = useState('en');
+  const [locale, setLocaleState] = useState('en');
+
+  useEffect(() => {
+    const saved = localStorage.getItem('ukcas_locale');
+    if (saved && messages[saved]) setLocaleState(saved);
+  }, []);
+
+  useEffect(() => {
+    document.documentElement.lang = locale;
+  }, [locale]);
+
+  const setLocale = useCallback((next: string) => {
+    if (!messages[next]) return;
+    setLocaleState(next);
+    localStorage.setItem('ukcas_locale', next);
+  }, []);
 
   const t = useCallback((key: string): string => {
     const keys = key.split('.');
@@ -48,4 +63,10 @@ export function useI18n() {
     throw new Error('useI18n must be used within an I18nProvider');
   }
   return context;
+}
+
+/** Renders a translated string; usable inside server components. */
+export function T({ k }: { k: string }) {
+  const { t } = useI18n();
+  return <>{t(k)}</>;
 }

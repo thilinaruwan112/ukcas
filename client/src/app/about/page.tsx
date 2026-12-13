@@ -3,6 +3,7 @@ import { Eye, Target, Compass } from "lucide-react";
 import type { Metadata } from 'next';
 import { Card } from "@/components/ui/card";
 import { PageIntro, BulletList } from "@/components/layout/PageIntro";
+import { T } from "@/context/i18n-provider";
 
 export const metadata: Metadata = {
   title: 'About Us',
@@ -21,35 +22,16 @@ export const metadata: Metadata = {
   },
 };
 
-const pillars = [
-  {
-    icon: Eye,
-    title: "Our Vision",
-    description:
-      "To contribute to the development of quality education through integrity, collaboration and continuous improvement.",
-  },
-  {
-    icon: Target,
-    title: "Our Mission",
-    description:
-      "To support education providers through structured evaluation, practical guidance, educational partnerships and transparent certification services.",
-  },
-  {
-    icon: Compass,
-    title: "Our Approach",
-    description:
-      "UKCAS promotes responsible educational practices through its own quality assurance framework, institutional assessment criteria and partnership procedures.",
-  },
-];
+const pillars = [Eye, Target, Compass];
 
-const values = ["Integrity", "Quality", "Transparency", "Collaboration", "Continuous Improvement"];
+const values = [<T key={0} k="About.values.0" />, <T key={1} k="About.values.1" />, <T key={2} k="About.values.2" />, <T key={3} k="About.values.3" />, <T key={4} k="About.values.4" />];
 
 export default function AboutPage() {
   return (
     <div className="py-16 md:py-24">
       <div className="container mx-auto px-4 md:px-6 space-y-20">
-        <PageIntro eyebrow="About UKCAS" title="About UKCAS">
-          Supporting Quality. Empowering Education.
+        <PageIntro eyebrow={<T k="About.eyebrow" />} title={<T k="About.title" />}>
+          <T k="About.tagline" />
         </PageIntro>
 
         <div className="grid md:grid-cols-2 gap-10 lg:gap-14 items-center">
@@ -63,37 +45,36 @@ export default function AboutPage() {
             />
           </div>
           <div className="space-y-5">
-            <span className="text-xs font-semibold uppercase tracking-wider text-primary">Who We Are</span>
-            <h2 className="text-3xl font-bold font-headline tracking-tight">A UK-Registered Educational Services Company</h2>
+            <span className="text-xs font-semibold uppercase tracking-wider text-primary"><T k="About.whoWeAre" /></span>
+            <h2 className="text-3xl font-bold font-headline tracking-tight"><T k="About.heading" /></h2>
             <p className="text-muted-foreground leading-relaxed">
-              United Kingdom College of Advanced Studies Ltd (UKCAS) is a UK-registered private company providing educational support, quality assurance, certification and institutional partnership services.
+              <T k="About.p1" />
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              We work with education and training providers to support programme development, institutional improvement and responsible certification practices.
+              <T k="About.p2" />
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              We aim to help institutions strengthen their operations while maintaining clear and accurate information for learners and other stakeholders.
+              <T k="About.p3" />
             </p>
           </div>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {pillars.map((pillar) => {
-            const Icon = pillar.icon;
+          {pillars.map((Icon, i) => {
             return (
-              <Card key={pillar.title} className="p-7 text-center flex flex-col items-center space-y-3 hover:shadow-lg transition-shadow">
+              <Card key={i} className="p-7 text-center flex flex-col items-center space-y-3 hover:shadow-lg transition-shadow">
                 <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-primary/10 text-primary mb-1">
                   <Icon className="h-7 w-7" />
                 </div>
-                <h3 className="text-xl font-semibold">{pillar.title}</h3>
-                <p className="text-sm text-muted-foreground leading-relaxed">{pillar.description}</p>
+                <h3 className="text-xl font-semibold"><T k={`About.pillars.${i}.title`} /></h3>
+                <p className="text-sm text-muted-foreground leading-relaxed"><T k={`About.pillars.${i}.desc`} /></p>
               </Card>
             );
           })}
         </div>
 
         <div className="max-w-3xl mx-auto space-y-5">
-          <h2 className="text-2xl md:text-3xl font-bold font-headline tracking-tight text-center">Our Core Values</h2>
+          <h2 className="text-2xl md:text-3xl font-bold font-headline tracking-tight text-center"><T k="About.valuesTitle" /></h2>
           <BulletList items={values} />
         </div>
       </div>

@@ -24,7 +24,7 @@ const languages = [
 export default function CountrySelectorModal() {
   const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
-  const { setLocale } = useI18n();
+  const { setLocale, t } = useI18n();
 
   useEffect(() => {
     if (pathname.startsWith('/s/print') || pathname.startsWith('/accreditation-letter')) {
@@ -56,10 +56,10 @@ export default function CountrySelectorModal() {
         <DialogHeader>
           <DialogTitle className="flex items-center gap-2">
             <Globe />
-            Select Your Language
+            {t('Language.title')}
           </DialogTitle>
           <DialogDescription>
-            Choose your preferred language for the website.
+            {t('Language.desc')}
           </DialogDescription>
         </DialogHeader>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 py-4">

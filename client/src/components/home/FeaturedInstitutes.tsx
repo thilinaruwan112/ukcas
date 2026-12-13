@@ -1,5 +1,6 @@
 
 'use client';
+import { T } from '@/context/i18n-provider';
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
@@ -39,10 +40,10 @@ export default function FeaturedInstitutes() {
         <section className="py-20 md:py-28 bg-secondary/30">
             <div className="container mx-auto px-4 md:px-6">
                 <div className="text-center space-y-4 mb-12">
-                    <h2 className="text-3xl md:text-4xl font-bold font-headline">Featured Partners</h2>
+                    <h2 className="text-3xl md:text-4xl font-bold font-headline"><T k="Featured.title" /></h2>
                     <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-                        Selected education and training providers that have completed a UKCAS quality review.
-                    </p>
+            <T k="Featured.subtitle" />
+          </p>
                 </div>
                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                     {[...Array(3)].map((_, i) => (
@@ -79,9 +80,9 @@ export default function FeaturedInstitutes() {
     <section className="py-20 md:py-28 bg-secondary/30">
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center space-y-4 mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">Featured Partners</h2>
+          <h2 className="text-3xl md:text-4xl font-bold font-headline"><T k="Featured.title" /></h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-            Selected education and training providers that have completed a UKCAS quality review.
+            <T k="Featured.subtitle" />
           </p>
         </div>
         
@@ -107,7 +108,7 @@ export default function FeaturedInstitutes() {
 
         <div className="mt-12 text-center">
             <Button asChild size="lg">
-                <Link href="/institutes">View Partner Directory</Link>
+                <Link href="/institutes"><T k="Featured.button" /></Link>
             </Button>
         </div>
       </div>

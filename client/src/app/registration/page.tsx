@@ -1,6 +1,5 @@
-
 'use client';
-
+import { T } from '@/context/i18n-provider';
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -82,12 +81,12 @@ export default function RegistrationPage() {
              <div className="mx-auto bg-primary text-primary-foreground w-14 h-14 rounded-2xl flex items-center justify-center mb-2 shadow-lg shadow-primary/20">
               <BadgeCheck className="h-7 w-7" />
             </div>
-            <CardTitle className="text-2xl md:text-3xl font-headline tracking-tight">Partner Quality Review Application</CardTitle>
+            <CardTitle className="text-2xl md:text-3xl font-headline tracking-tight"><T k="Registration.title" /></CardTitle>
             <CardDescription className="max-w-md mx-auto">
-              Complete the form below to begin the UKCAS quality review process.
+              <T k="Registration.desc" />
             </CardDescription>
             <p className="max-w-md mx-auto text-xs text-muted-foreground pt-2">
-              UKCAS Quality Review reflects assessment against the UKCAS private quality assurance framework. Recognition of an institution or its programmes by other bodies is determined by those bodies.
+              <T k="Registration.notice" />
             </p>
           </CardHeader>
           <CardContent className="pt-6">
