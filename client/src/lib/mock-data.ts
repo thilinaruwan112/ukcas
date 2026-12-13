@@ -59,7 +59,7 @@ export const mockBlogPosts: BlogPost[] = [
     author: 'John Smith',
     date: '2024-06-28',
     imageUrl: 'https://images.unsplash.com/photo-1599081595468-de614fc93694?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlZHVjYXRpb24lMjBsZWFybmluZ3xlbnwwfHx8fDE3NTM2OTI3NzR8MA&ixlib=rb-4.1.0&q=80&w=1080',
-    excerpt: 'A UKCAS accreditation is more than a badge; it\'s a commitment to excellence and a passport to global recognition.',
+    excerpt: 'A UKCAS accreditation is more than a badge; it\'s a commitment to structured quality assurance and continuous improvement.',
     content: '<p>Learn about the rigorous standards and benefits that come with a UKCAS accreditation, and how it can elevate your institution\'s profile on the world stage.</p>',
   },
 ];

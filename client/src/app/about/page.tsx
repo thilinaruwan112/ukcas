@@ -1,20 +1,21 @@
 import Image from "next/image";
-import { BadgeCheck, Globe, Scale } from "lucide-react";
+import { Eye, Target, Compass } from "lucide-react";
 import type { Metadata } from 'next';
 import { Card } from "@/components/ui/card";
+import { PageIntro, BulletList } from "@/components/layout/PageIntro";
 
 export const metadata: Metadata = {
   title: 'About Us',
-  description: 'Learn about the mission, vision, and values of the United Kingdom College of Advanced Studies (UKCAS). Discover our commitment to fostering educational excellence worldwide.',
+  description: 'United Kingdom College of Advanced Studies Ltd (UKCAS) is a UK-registered private company providing educational support, quality assurance, certification and institutional partnership services.',
   openGraph: {
     title: 'About Us | UKCAS',
-    description: 'Learn about the mission, vision, and values of the United Kingdom College of Advanced Studies (UKCAS).',
+    description: 'United Kingdom College of Advanced Studies Ltd (UKCAS) is a UK-registered private company providing educational support, quality assurance, certification and institutional partnership services.',
     images: [
       {
         url: 'https://images.unsplash.com/photo-1558989292-769fbc427975?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxvdXIlMjBtaXNzaW9ufGVufDB8fHx8MTc1Mzc4NjEwOXww&ixlib=rb-4.1.0&q=80&w=1080',
         width: 1200,
         height: 630,
-        alt: 'Our Mission at UKCAS',
+        alt: 'About UKCAS',
       },
     ],
   },
@@ -22,38 +23,34 @@ export const metadata: Metadata = {
 
 const pillars = [
   {
-    icon: Globe,
-    title: "Global Vision",
+    icon: Eye,
+    title: "Our Vision",
     description:
-      "To be the world's most trusted and respected accreditation body, recognized for our commitment to quality, innovation, and integrity in education.",
+      "To contribute to the development of quality education through integrity, collaboration and continuous improvement.",
   },
   {
-    icon: BadgeCheck,
-    title: "Our Values",
+    icon: Target,
+    title: "Our Mission",
     description:
-      "Integrity, Excellence, Collaboration, and Transparency are the pillars of our organization, guiding every decision we make.",
+      "To support education providers through structured evaluation, practical guidance, educational partnerships and transparent certification services.",
   },
   {
-    icon: Scale,
-    title: "Rigorous Standards",
+    icon: Compass,
+    title: "Our Approach",
     description:
-      "Our accreditation framework is built on comprehensive criteria that assess every aspect of an institution's operations.",
+      "UKCAS promotes responsible educational practices through its own quality assurance framework, institutional assessment criteria and partnership procedures.",
   },
 ];
+
+const values = ["Integrity", "Quality", "Transparency", "Collaboration", "Continuous Improvement"];
 
 export default function AboutPage() {
   return (
     <div className="py-16 md:py-24">
       <div className="container mx-auto px-4 md:px-6 space-y-20">
-        <div className="text-center space-y-3 max-w-3xl mx-auto">
-          <span className="inline-block rounded-full bg-primary/10 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-primary">
-            About UKCAS
-          </span>
-          <h1 className="text-3xl md:text-5xl font-bold font-headline tracking-tight">About UKCAS</h1>
-          <p className="text-base md:text-xl text-muted-foreground">
-            The United Kingdom College of Advanced Studies is dedicated to fostering and recognizing educational excellence across the globe.
-          </p>
-        </div>
+        <PageIntro eyebrow="About UKCAS" title="About UKCAS">
+          Supporting Quality. Empowering Education.
+        </PageIntro>
 
         <div className="grid md:grid-cols-2 gap-10 lg:gap-14 items-center">
           <div className="relative h-80 md:h-[420px] w-full overflow-hidden rounded-2xl border border-border/70 shadow-xl">
@@ -67,12 +64,15 @@ export default function AboutPage() {
           </div>
           <div className="space-y-5">
             <span className="text-xs font-semibold uppercase tracking-wider text-primary">Who We Are</span>
-            <h2 className="text-3xl font-bold font-headline tracking-tight">Our Mission</h2>
+            <h2 className="text-3xl font-bold font-headline tracking-tight">A UK-Registered Educational Services Company</h2>
             <p className="text-muted-foreground leading-relaxed">
-              Our mission is to establish, maintain, and promote the highest standards of quality in education through a rigorous, fair, and transparent accreditation process. We aim to empower institutions to achieve their full potential and to provide students and employers with a trusted benchmark for academic and professional excellence.
+              United Kingdom College of Advanced Studies Ltd (UKCAS) is a UK-registered private company providing educational support, quality assurance, certification and institutional partnership services.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              We believe that quality education is the cornerstone of progress and we are committed to being a leading force in its advancement worldwide.
+              We work with education and training providers to support programme development, institutional improvement and responsible certification practices.
+            </p>
+            <p className="text-muted-foreground leading-relaxed">
+              We aim to help institutions strengthen their operations while maintaining clear and accurate information for learners and other stakeholders.
             </p>
           </div>
         </div>
@@ -90,6 +90,11 @@ export default function AboutPage() {
               </Card>
             );
           })}
+        </div>
+
+        <div className="max-w-3xl mx-auto space-y-5">
+          <h2 className="text-2xl md:text-3xl font-bold font-headline tracking-tight text-center">Our Core Values</h2>
+          <BulletList items={values} />
         </div>
       </div>
     </div>

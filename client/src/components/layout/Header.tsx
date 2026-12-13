@@ -17,12 +17,11 @@ export default function Header() {
 
   const navLinks = [
     { href: '/', label: t('Header.home') },
-    { href: '/services', label: t('Header.services') },
-    { href: '/institutes', label: 'Institutes' },
-    { href: '/verify-certificate', label: t('Header.verify') },
-    { href: '/blog', label: t('Header.blog') },
-    { href: '/events', label: t('Header.events') },
     { href: '/about', label: t('Header.about') },
+    { href: '/services', label: t('Header.services') },
+    { href: '/partnerships', label: t('Header.partnerships') },
+    { href: '/institutes', label: 'Partner Directory' },
+    { href: '/verify-certificate', label: t('Header.verify') },
   ];
 
   const isActive = (href: string) =>
@@ -80,7 +79,7 @@ export default function Header() {
             <Link href="/login">{t('Header.login')}</Link>
           </Button>
           <Button size="sm" asChild className="rounded-full px-5 shadow-sm">
-            <Link href="/registration">{t('Header.register')}</Link>
+            <Link href="/partnerships">{t('Header.register')}</Link>
           </Button>
         </div>
 
@@ -128,7 +127,7 @@ export default function Header() {
                     <Link href="/login">{t('Header.login')}</Link>
                   </Button>
                   <Button asChild>
-                    <Link href="/registration">{t('Header.register')}</Link>
+                    <Link href="/partnerships">{t('Header.register')}</Link>
                   </Button>
                 </div>
               </div>

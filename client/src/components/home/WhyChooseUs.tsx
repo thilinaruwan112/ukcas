@@ -4,21 +4,23 @@ import { CheckCircle2 } from "lucide-react";
 const reasons = [
   {
     number: "01",
-    title: "Global Recognition",
-    description:
-      "Our accreditation is a mark of quality respected by institutions and employers worldwide, enhancing your global profile.",
+    title: "Structured Quality Framework",
+    description: "A defined approach to institutional evaluation and continuous improvement.",
   },
   {
     number: "02",
-    title: "Rigorous Standards",
-    description:
-      "We employ a comprehensive, fair, and transparent evaluation process that ensures the highest standards of educational excellence.",
+    title: "Transparent Processes",
+    description: "Clear assessment criteria, partnership requirements and certification procedures.",
   },
   {
     number: "03",
-    title: "Partnership in Growth",
-    description:
-      "We partner with institutions to foster ongoing development, innovation, and continuous improvement in education.",
+    title: "Digital Solutions",
+    description: "Online tools for student records, certificate management and verification.",
+  },
+  {
+    number: "04",
+    title: "Collaborative Growth",
+    description: "Working with education providers to support responsible and sustainable development.",
   },
 ];
 
@@ -34,7 +36,7 @@ export default function WhyChooseUs() {
             Why Choose UKCAS?
           </h2>
           <p className="text-base md:text-lg text-muted-foreground">
-            Elevate your institution&apos;s profile with an accreditation that signifies trust, quality, and global prestige.
+            Build trust and strengthen quality through a clear, documented and collaborative approach.
           </p>
         </div>
 

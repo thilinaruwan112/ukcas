@@ -256,6 +256,16 @@ export async function generateCertificatePdf(params: {
     font: timesRoman,
     color: rgb(0, 0, 0),
   });
+  page.drawText(
+    'Non-regulated educational certificate. Not a government-regulated qualification or professional licence.',
+    {
+      x: 72,
+      y: 124,
+      size: 7.5,
+      font: helvetica,
+      color: rgb(0.3, 0.32, 0.36),
+    }
+  );
 
   const qrBuffer = await QRCode.toBuffer(verificationUrl, {
     errorCorrectionLevel: 'H',

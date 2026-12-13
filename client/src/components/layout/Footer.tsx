@@ -10,7 +10,7 @@ export default function Footer() {
           <div className="lg:col-span-4 space-y-5">
             <Logo variant="white" />
             <p className="text-sm leading-relaxed text-slate-400 max-w-sm">
-              United Kingdom College of Advanced Studies (UKCAS). Setting a trusted global benchmark for institutional accreditation and credential verification.
+              UNITED KINGDOM COLLEGE OF ADVANCED STUDIES LTD. Educational Quality Assurance, Institutional Partnerships &amp; Certification Services.
             </p>
             <div className="flex items-center gap-3">
               <Link
@@ -41,8 +41,10 @@ export default function Footer() {
             <h4 className="text-sm font-semibold uppercase tracking-wider text-white mb-4">Quick Links</h4>
             <ul className="space-y-2.5 text-sm">
               <li><Link href="/about" className="text-slate-400 hover:text-white transition-colors">About Us</Link></li>
-              <li><Link href="/services" className="text-slate-400 hover:text-white transition-colors">Services</Link></li>
-              <li><Link href="/institutes" className="text-slate-400 hover:text-white transition-colors">Institutes</Link></li>
+              <li><Link href="/services" className="text-slate-400 hover:text-white transition-colors">Our Services</Link></li>
+              <li><Link href="/accreditation" className="text-slate-400 hover:text-white transition-colors">Institutional Accreditation</Link></li>
+              <li><Link href="/certification" className="text-slate-400 hover:text-white transition-colors">Certification Services</Link></li>
+              <li><Link href="/institutes" className="text-slate-400 hover:text-white transition-colors">UKCAS Partner Directory</Link></li>
               <li><Link href="/blog" className="text-slate-400 hover:text-white transition-colors">Blog</Link></li>
               <li><Link href="/events" className="text-slate-400 hover:text-white transition-colors">Events</Link></li>
             </ul>
@@ -51,6 +53,7 @@ export default function Footer() {
           <div className="lg:col-span-3">
             <h4 className="text-sm font-semibold uppercase tracking-wider text-white mb-4">For Institutes</h4>
             <ul className="space-y-2.5 text-sm">
+              <li><Link href="/partnerships" className="text-slate-400 hover:text-white transition-colors">Become a Partner</Link></li>
               <li><Link href="/registration" className="text-slate-400 hover:text-white transition-colors">Apply for Accreditation</Link></li>
               <li><Link href="/login" className="text-slate-400 hover:text-white transition-colors">Institute &amp; Admin Portal</Link></li>
               <li><Link href="/verify-certificate" className="text-slate-400 hover:text-white transition-colors">Certificate Verification</Link></li>
@@ -58,9 +61,10 @@ export default function Footer() {
             <div className="mt-5 rounded-lg border border-slate-800 bg-slate-900/70 p-3 text-xs space-y-1.5">
               <div className="flex items-center gap-1.5 text-amber-400 font-medium">
                 <ShieldCheck className="h-3.5 w-3.5" />
-                UKPRN: 10099298
+                UK Provider Reference Number (UKPRN): 10099298
               </div>
-              <p className="text-slate-400">Company Reg: 16348189</p>
+              <p className="text-slate-400">Registered in England and Wales</p>
+              <p className="text-slate-400">Company Number: 16348189</p>
               <a
                 href="https://www.ukrlp.co.uk/"
                 target="_blank"
@@ -78,7 +82,7 @@ export default function Footer() {
             <div className="text-sm space-y-3 text-slate-400">
               <div className="flex items-start gap-2.5">
                 <MapPin className="h-4 w-4 text-primary shrink-0 mt-0.5" />
-                <span>182-184 High Street North, East Ham, London, E6 2JA, United Kingdom</span>
+                <span><span className="block text-slate-300 font-medium">Registered Office:</span>Office 19022, 182&ndash;184 High Street North, East Ham, London, E6 2JA, United Kingdom</span>
               </div>
               <div className="flex items-center gap-2.5">
                 <Mail className="h-4 w-4 text-primary shrink-0" />
@@ -90,9 +94,13 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-slate-800/80 mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-          <p>&copy; {new Date().getFullYear()} United Kingdom College of Advanced Studies (UKCAS). All Rights Reserved.</p>
-          <p>International Accreditation &amp; Credential Verification</p>
+        <p className="mt-12 text-xs leading-relaxed text-slate-500 max-w-4xl">
+          Companies House registration and UKRLP registration do not constitute academic accreditation, government endorsement or recognition of qualifications. UKCAS accreditation is a private quality assurance scheme and is not government accreditation or recognition by a national qualifications regulator.
+        </p>
+
+        <div className="border-t border-slate-800/80 mt-6 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+          <p>&copy; {new Date().getFullYear()} United Kingdom College of Advanced Studies Ltd. All Rights Reserved.</p>
+          <p>Quality &bull; Integrity &bull; Collaboration</p>
         </div>
       </div>
     </footer>

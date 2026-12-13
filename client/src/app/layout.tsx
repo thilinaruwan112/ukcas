@@ -27,14 +27,14 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://ukcas.co.uk';
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'UKCAS - Global Accreditation & Certificate Verification',
+    default: 'UKCAS - Educational Quality Assurance & Certification Services',
     template: '%s | UKCAS',
   },
-  description: 'The United Kingdom College of Advanced Studies (UKCAS) provides prestigious accreditation for educational institutions and a secure platform for certificate verification worldwide.',
-  keywords: ['UKCAS', 'accreditation', 'higher education', 'certificate verification', 'institutional accreditation', 'global education standards'],
+  description: 'United Kingdom College of Advanced Studies (UKCAS) is a UK-registered educational services company providing quality assurance, institutional accreditation, certification and certificate verification services to education and training providers.',
+  keywords: ['UKCAS', 'accreditation', 'higher education', 'certificate verification', 'institutional accreditation', 'quality assurance', 'educational partnerships'],
   openGraph: {
-    title: 'UKCAS - Global Accreditation & Certificate Verification',
-    description: 'The United Kingdom College of Advanced Studies (UKCAS) provides prestigious accreditation for educational institutions and a secure platform for certificate verification worldwide.',
+    title: 'UKCAS - Educational Quality Assurance & Certification Services',
+    description: 'United Kingdom College of Advanced Studies (UKCAS) is a UK-registered educational services company providing quality assurance, institutional accreditation, certification and certificate verification services to education and training providers.',
     images: [
       {
         url: 'https://content-provider.pharmacollege.lk/ukcas/og-image.png',
@@ -49,8 +49,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'UKCAS - Global Accreditation & Certificate Verification',
-    description: 'The United Kingdom College of Advanced Studies (UKCAS) provides prestigious accreditation for educational institutions and a secure platform for certificate verification worldwide.',
+    title: 'UKCAS - Educational Quality Assurance & Certification Services',
+    description: 'United Kingdom College of Advanced Studies (UKCAS) is a UK-registered educational services company providing quality assurance, institutional accreditation, certification and certificate verification services to education and training providers.',
     images: ['https://content-provider.pharmacollege.lk/ukcas/og-image.png'],
   },
   icons: {

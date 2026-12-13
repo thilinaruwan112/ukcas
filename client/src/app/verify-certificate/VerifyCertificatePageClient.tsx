@@ -71,11 +71,11 @@ export function VerifyCertificatePageClient() {
         <div className="text-center space-y-3 max-w-xl">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-primary/10 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-primary">
             <ShieldCheck className="h-3.5 w-3.5" />
-            Official Registry
+            UKCAS Certificate Records
           </span>
           <h1 className="text-3xl md:text-5xl font-bold font-headline tracking-tight">Verify a Certificate</h1>
           <p className="text-muted-foreground">
-            Enter the unique certificate ID to instantly verify the authenticity of a UKCAS-endorsed qualification.
+            Verify certificate records issued or registered through the UKCAS certification system. Enter the unique certificate reference number to check the available certificate details.
           </p>
         </div>
 
@@ -167,6 +167,17 @@ export function VerifyCertificatePageClient() {
             </CardContent>
           </Card>
         )}
+
+        <div className="w-full max-w-2xl rounded-xl border bg-muted/30 p-5 text-sm text-muted-foreground space-y-2">
+          <p className="font-semibold text-foreground">Important Information</p>
+          <p>
+            Successful verification confirms that a matching certificate record exists within the UKCAS system. It does not establish academic equivalence, government recognition, professional registration or eligibility to practise a regulated profession.
+          </p>
+          <p>
+            For further assistance, contact{' '}
+            <a href="mailto:info@ukcas.co.uk" className="text-primary underline underline-offset-4">info@ukcas.co.uk</a>.
+          </p>
+        </div>
       </div>
     </div>
   );

@@ -141,11 +141,11 @@ export default function PrintAccreditationLetterPage() {
 
                             <p>Dear Sir/Madam,</p>
                             
-                            <p>We are pleased to confirm that <span className="font-bold">{institute.name}</span>, holding the UKCAS Provider Code <span className="font-bold">{institute.code}</span>, is a fully accredited institution by the United Kingdom College of Advanced Studies (UKCAS).</p>
+                            <p>We are pleased to confirm that <span className="font-bold">{institute.name}</span>, holding the UKCAS Provider Code <span className="font-bold">{institute.code}</span>, holds institutional accreditation under the United Kingdom College of Advanced Studies (UKCAS) private quality assurance framework.</p>
 
-                            <p>This accreditation signifies that {institute.name} has successfully met our rigorous standards for educational quality, institutional integrity, and student support. The accreditation is valid until <span className="font-bold">{new Date(institute.accreditation_valid_until).toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric' })}</span>, subject to annual review.</p>
+                            <p>This accreditation signifies that {institute.name} has met the applicable UKCAS criteria for educational quality, institutional integrity, and student support. The accreditation is valid until <span className="font-bold">{new Date(institute.accreditation_valid_until).toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric' })}</span>, subject to annual review.</p>
                             
-                            <p>UKCAS is a prestigious international body dedicated to advancing academic and professional standards worldwide. Our accreditation provides assurance to students, parents, and employers that an institution offers high-quality education that is globally recognized.</p>
+                            <p>UKCAS accreditation reflects an institution&apos;s assessment against the UKCAS private quality assurance framework. It does not constitute government accreditation, statutory approval or recognition by a national qualifications regulator.</p>
                             
                             <p>We congratulate {institute.name} on its commitment to excellence in education.</p>
                         </div>

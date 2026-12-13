@@ -242,6 +242,7 @@ export default function PrintCertificatePage() {
                                 <div className="border-t-2 border-black w-52 pt-2 text-sm">
                                     <p className="font-bold">Director of Accreditation</p>
                                     <p>United Kingdom College of Advanced Studies</p>
+                                    <p className="text-[9px] text-gray-600 pt-1 max-w-xs">Non-regulated educational certificate. Not a government-regulated qualification or professional licence.</p>
                                 </div>
                             </div>
                             {qrCodeUrl && (

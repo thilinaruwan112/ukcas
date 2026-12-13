@@ -1,19 +1,20 @@
 {
   "Header": {
     "home": "Home",
-    "services": "Services",
+    "services": "Our Services",
     "blog": "Blog",
     "events": "Events",
     "verify": "Verify Certificate",
-    "about": "About",
+    "about": "About Us",
     "login": "Login",
-    "register": "Register Institute"
+    "register": "Become a Partner",
+    "partnerships": "Partnerships"
   },
   "Hero": {
-    "title": "The Global Standard in Educational Accreditation",
-    "subtitle": "The United Kingdom College of Advanced Studies (UKCAS) provides prestigious accreditation to educational institutions worldwide, ensuring the highest standards of quality and integrity.",
-    "button1": "Become Accredited",
-    "button2": "Find an Institute"
+    "title": "Supporting Quality. Empowering Education.",
+    "subtitle": "United Kingdom College of Advanced Studies (UKCAS) is a UK-registered educational services company supporting education and training providers through quality assurance, institutional accreditation, academic collaboration and certification services.",
+    "button1": "Become a Partner",
+    "button2": "Partner Directory"
   },
   "Login": {
     "portalLogin": "Portal Login",

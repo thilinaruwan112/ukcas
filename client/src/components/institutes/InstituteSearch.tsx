@@ -105,11 +105,11 @@ export default function InstituteSearch() {
       <div className="container relative mx-auto px-4 md:px-6">
         <div className="text-center space-y-3 mb-12 max-w-2xl mx-auto">
           <span className="inline-block rounded-full bg-primary/10 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-primary">
-            Global Directory
+            Partner Directory
           </span>
-          <h1 className="text-3xl md:text-5xl font-bold font-headline tracking-tight">Accredited Institutes</h1>
+          <h1 className="text-3xl md:text-5xl font-bold font-headline tracking-tight">UKCAS Partner Directory</h1>
           <p className="text-base md:text-lg text-muted-foreground">
-            Explore our global network of trusted and accredited institutions.
+            Education and training providers holding UKCAS institutional accreditation under the UKCAS private quality assurance framework.
           </p>
         </div>
 

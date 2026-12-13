@@ -1,36 +1,36 @@
 import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
-import { BadgeCheck, FileSearch, Users, GraduationCap, Calendar, Newspaper } from "lucide-react";
+import { BadgeCheck, FileSearch, Award, Lightbulb, BookOpen, Handshake } from "lucide-react";
 
 const features = [
   {
     icon: BadgeCheck,
-    title: "Institute Accreditation",
-    description: "We provide rigorous and respected accreditation for higher education institutions globally.",
+    title: "Institutional Accreditation",
+    description: "Institutional assessment and accreditation through the UKCAS private quality assurance framework.",
+  },
+  {
+    icon: Award,
+    title: "Certification Services",
+    description: "Certificate issuance and management solutions for eligible programmes delivered by partner institutions.",
   },
   {
     icon: FileSearch,
     title: "Certificate Verification",
-    description: "Instantly verify the authenticity of certificates issued by our accredited partners.",
+    description: "Online verification of certificates recorded within the UKCAS system.",
   },
   {
-    icon: Users,
-    title: "Student Management",
-    description: "A dedicated portal for institutes to manage student records and issue official certificates.",
+    icon: Lightbulb,
+    title: "Educational Consultancy",
+    description: "Practical guidance to support institutional development and educational quality improvement.",
   },
   {
-    icon: Newspaper,
-    title: "Informative Blog",
-    description: "Stay updated with the latest trends and news in the world of education and accreditation.",
+    icon: BookOpen,
+    title: "Curriculum Review",
+    description: "Support for programme development, learning outcomes and assessment practices.",
   },
   {
-    icon: Calendar,
-    title: "Upcoming Events",
-    description: "Discover global educational events, workshops, and summits organized or endorsed by UKCAS.",
-  },
-  {
-    icon: GraduationCap,
-    title: "Global Directory",
-    description: "Explore our comprehensive directory of accredited institutes from around the world.",
+    icon: Handshake,
+    title: "Institutional Partnerships",
+    description: "Collaborative opportunities for education and training providers.",
   },
 ];
 
@@ -40,13 +40,13 @@ export default function Features() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center space-y-3 mb-14 max-w-2xl mx-auto">
           <span className="inline-block rounded-full bg-primary/10 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-primary">
-            Our Capabilities
+            Our Services
           </span>
           <h2 className="text-3xl md:text-4xl font-bold font-headline tracking-tight">
-            A Commitment to Excellence
+            Quality-Focused Educational Services
           </h2>
           <p className="text-base md:text-lg text-muted-foreground">
-            UKCAS offers a comprehensive suite of services designed to uphold and advance the quality of global education.
+            Supporting education and training providers through quality assurance, certification and collaboration.
           </p>
         </div>
 
