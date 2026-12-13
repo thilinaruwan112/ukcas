@@ -108,7 +108,7 @@ export default function PrintAccreditationLetterPage() {
                             Back
                         </Button>
                         <span className="hidden sm:inline-block text-sm font-medium text-muted-foreground">
-                            Accreditation Letter &bull; <span className="text-foreground">{institute.name}</span>
+                            Partner Quality Confirmation &bull; <span className="text-foreground">{institute.name}</span>
                         </span>
                     </div>
                     <Button size="sm" onClick={handlePrint}>
@@ -137,15 +137,15 @@ export default function PrintAccreditationLetterPage() {
                         </div>
 
                         <div className="mt-8 space-y-6 text-base leading-relaxed">
-                            <h1 className="text-xl font-bold underline">Confirmation of UKCAS Accreditation</h1>
+                            <h1 className="text-xl font-bold underline">Confirmation of UKCAS Partner Quality Review</h1>
 
                             <p>Dear Sir/Madam,</p>
                             
-                            <p>We are pleased to confirm that <span className="font-bold">{institute.name}</span>, holding the UKCAS Provider Code <span className="font-bold">{institute.code}</span>, holds institutional accreditation under the United Kingdom College of Advanced Studies (UKCAS) private quality assurance framework.</p>
+                            <p>We are pleased to confirm that <span className="font-bold">{institute.name}</span>, holding the UKCAS Provider Code <span className="font-bold">{institute.code}</span>, has completed a quality review under the United Kingdom College of Advanced Studies (UKCAS) private quality assurance framework.</p>
 
-                            <p>This accreditation signifies that {institute.name} has met the applicable UKCAS criteria for educational quality, institutional integrity, and student support. The accreditation is valid until <span className="font-bold">{new Date(institute.accreditation_valid_until).toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric' })}</span>, subject to annual review.</p>
+                            <p>This confirmation signifies that {institute.name} has met the applicable UKCAS criteria for educational quality, institutional integrity, and student support. This confirmation is valid until <span className="font-bold">{new Date(institute.accreditation_valid_until).toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric' })}</span>, subject to annual review.</p>
                             
-                            <p>UKCAS accreditation reflects an institution&apos;s assessment against the UKCAS private quality assurance framework. It does not constitute government accreditation, statutory approval or recognition by a national qualifications regulator.</p>
+                            <p>UKCAS Quality Review reflects an institution&apos;s assessment against the UKCAS private quality assurance framework. It does not constitute accreditation, government approval, statutory recognition or recognition by a national qualifications regulator.</p>
                             
                             <p>We congratulate {institute.name} on its commitment to excellence in education.</p>
                         </div>

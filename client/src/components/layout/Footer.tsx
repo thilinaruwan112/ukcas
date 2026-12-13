@@ -42,7 +42,7 @@ export default function Footer() {
             <ul className="space-y-2.5 text-sm">
               <li><Link href="/about" className="text-slate-400 hover:text-white transition-colors">About Us</Link></li>
               <li><Link href="/services" className="text-slate-400 hover:text-white transition-colors">Our Services</Link></li>
-              <li><Link href="/accreditation" className="text-slate-400 hover:text-white transition-colors">Institutional Accreditation</Link></li>
+              <li><Link href="/quality-review" className="text-slate-400 hover:text-white transition-colors">Institutional Quality Review</Link></li>
               <li><Link href="/certification" className="text-slate-400 hover:text-white transition-colors">Certification Services</Link></li>
               <li><Link href="/institutes" className="text-slate-400 hover:text-white transition-colors">UKCAS Partner Directory</Link></li>
               <li><Link href="/blog" className="text-slate-400 hover:text-white transition-colors">Blog</Link></li>
@@ -53,7 +53,7 @@ export default function Footer() {
             <h4 className="text-sm font-semibold uppercase tracking-wider text-white mb-4">For Institutes</h4>
             <ul className="space-y-2.5 text-sm">
               <li><Link href="/partnerships" className="text-slate-400 hover:text-white transition-colors">Become a Partner</Link></li>
-              <li><Link href="/registration" className="text-slate-400 hover:text-white transition-colors">Apply for Accreditation</Link></li>
+              <li><Link href="/registration" className="text-slate-400 hover:text-white transition-colors">Apply for Quality Review</Link></li>
               <li><Link href="/login" className="text-slate-400 hover:text-white transition-colors">Institute &amp; Admin Portal</Link></li>
               <li><Link href="/verify-certificate" className="text-slate-400 hover:text-white transition-colors">Certificate Verification</Link></li>
             </ul>
@@ -94,7 +94,7 @@ export default function Footer() {
         </div>
 
         <p className="mt-12 text-xs leading-relaxed text-slate-500 max-w-4xl">
-          Companies House registration and UKRLP registration do not constitute academic accreditation, government endorsement or recognition of qualifications. UKCAS accreditation is a private quality assurance scheme and is not government accreditation or recognition by a national qualifications regulator.
+          Companies House registration and UKRLP registration do not constitute academic accreditation, government endorsement or recognition of qualifications. UKCAS is not an accreditation body or a regulated awarding organisation. UKCAS Quality Review is a private quality assurance service and is not government approval or recognition by a national qualifications regulator.
         </p>
 
         <div className="border-t border-slate-800/80 mt-6 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">

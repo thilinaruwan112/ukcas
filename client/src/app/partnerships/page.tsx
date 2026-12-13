@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 const opportunities = [
-  "Private institutional accreditation",
+  "Institutional quality review",
   "Programme review and endorsement",
   "Joint certification arrangements",
   "Student record management",

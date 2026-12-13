@@ -82,12 +82,12 @@ export default function RegistrationPage() {
              <div className="mx-auto bg-primary text-primary-foreground w-14 h-14 rounded-2xl flex items-center justify-center mb-2 shadow-lg shadow-primary/20">
               <BadgeCheck className="h-7 w-7" />
             </div>
-            <CardTitle className="text-2xl md:text-3xl font-headline tracking-tight">Institute Accreditation Application</CardTitle>
+            <CardTitle className="text-2xl md:text-3xl font-headline tracking-tight">Partner Quality Review Application</CardTitle>
             <CardDescription className="max-w-md mx-auto">
-              Complete the form below to begin the accreditation process with UKCAS.
+              Complete the form below to begin the UKCAS quality review process.
             </CardDescription>
             <p className="max-w-md mx-auto text-xs text-muted-foreground pt-2">
-              UKCAS accreditation reflects assessment against the UKCAS private quality assurance framework. It does not constitute government accreditation, statutory approval or recognition by a national qualifications regulator.
+              UKCAS Quality Review reflects assessment against the UKCAS private quality assurance framework. It does not constitute accreditation, government approval, statutory recognition or recognition by a national qualifications regulator.
             </p>
           </CardHeader>
           <CardContent className="pt-6">

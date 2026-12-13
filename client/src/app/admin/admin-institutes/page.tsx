@@ -108,7 +108,7 @@ export default function AdminInstitutesPage() {
             <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                 <div>
                     <h1 className="text-2xl font-bold">Institute Management</h1>
-                    <p className="text-muted-foreground">Manage accreditation applications and create new institutes.</p>
+                    <p className="text-muted-foreground">Manage partner applications and create new institutes.</p>
                 </div>
                  <Button asChild className="w-full sm:w-auto">
                     <Link href="/admin/admin-institutes/new">
@@ -119,7 +119,7 @@ export default function AdminInstitutesPage() {
             </div>
             <Card>
                 <CardHeader>
-                    <CardTitle>Accreditation Applications</CardTitle>
+                    <CardTitle>Partner Applications</CardTitle>
                     <CardDescription>Review, approve, or deny applications from institutes.</CardDescription>
                 </CardHeader>
                 <CardContent className="p-0">

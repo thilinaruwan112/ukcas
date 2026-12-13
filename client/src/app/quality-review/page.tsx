@@ -4,8 +4,8 @@ import { Button } from "@/components/ui/button";
 import { PageIntro, ScopeNotice, BulletList } from "@/components/layout/PageIntro";
 
 export const metadata: Metadata = {
-  title: 'Institutional Accreditation',
-  description: 'UKCAS Institutional Accreditation is a private institutional assessment scheme supporting education and training providers in reviewing and improving their educational practices.',
+  title: 'Institutional Quality Review',
+  description: 'UKCAS Institutional Quality Review is a private quality assurance service supporting education and training providers in reviewing and improving their educational practices.',
 };
 
 const areas = [
@@ -23,16 +23,16 @@ const steps = [
   "Provide supporting institutional documents.",
   "Undergo a quality assessment.",
   "Receive assessment feedback.",
-  "Obtain accreditation upon meeting the applicable UKCAS criteria.",
-  "Maintain compliance with renewal requirements.",
+  "Receive UKCAS partner quality confirmation upon meeting the applicable UKCAS criteria.",
+  "Maintain quality standards through periodic review.",
 ];
 
-export default function AccreditationPage() {
+export default function QualityReviewPage() {
   return (
     <div className="py-16 md:py-24">
       <div className="container mx-auto px-4 md:px-6 max-w-4xl space-y-14">
-        <PageIntro eyebrow="A Structured Approach to Educational Quality" title="UKCAS Institutional Accreditation">
-          UKCAS Institutional Accreditation is a private institutional assessment scheme designed to support education and training providers in reviewing and improving their educational practices.
+        <PageIntro eyebrow="A Structured Approach to Educational Quality" title="UKCAS Institutional Quality Review">
+          UKCAS Institutional Quality Review is a private quality assurance service designed to support education and training providers in reviewing and improving their educational practices.
         </PageIntro>
 
         <section className="space-y-5">
@@ -41,7 +41,7 @@ export default function AccreditationPage() {
         </section>
 
         <section className="space-y-5">
-          <h2 className="text-2xl font-bold font-headline">Accreditation Process</h2>
+          <h2 className="text-2xl font-bold font-headline">Review Process</h2>
           <ol className="space-y-3">
             {steps.map((step, i) => (
               <li key={step} className="flex items-start gap-4 rounded-lg border bg-card p-4">
@@ -54,15 +54,15 @@ export default function AccreditationPage() {
           </ol>
         </section>
 
-        <ScopeNotice title="Scope of Accreditation">
+        <ScopeNotice title="Scope of Quality Review">
           <p>
-            UKCAS accreditation reflects an institution&apos;s assessment against the UKCAS private quality assurance framework. It does not constitute government accreditation, statutory approval or recognition by a national qualifications regulator.
+            UKCAS Quality Review reflects an institution&apos;s assessment against the UKCAS private quality assurance framework. It does not constitute accreditation, government approval, statutory recognition or recognition by a national qualifications regulator.
           </p>
         </ScopeNotice>
 
         <div className="text-center">
           <Button size="lg" asChild className="rounded-full px-7">
-            <Link href="/registration">Apply for Accreditation</Link>
+            <Link href="/registration">Apply for Quality Review</Link>
           </Button>
         </div>
       </div>

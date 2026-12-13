@@ -109,7 +109,7 @@ export default function InstituteSearch() {
           </span>
           <h1 className="text-3xl md:text-5xl font-bold font-headline tracking-tight">UKCAS Partner Directory</h1>
           <p className="text-base md:text-lg text-muted-foreground">
-            Education and training providers holding UKCAS institutional accreditation under the UKCAS private quality assurance framework.
+            Education and training providers that have completed a UKCAS quality review under the UKCAS private quality assurance framework.
           </p>
         </div>
 

@@ -4,8 +4,8 @@ import { BadgeCheck, FileSearch, Award, Lightbulb, BookOpen, Handshake } from "l
 const features = [
   {
     icon: BadgeCheck,
-    title: "Institutional Accreditation",
-    description: "Institutional assessment and accreditation through the UKCAS private quality assurance framework.",
+    title: "Institutional Quality Review",
+    description: "Institutional quality review through the UKCAS private quality assurance framework.",
   },
   {
     icon: Award,

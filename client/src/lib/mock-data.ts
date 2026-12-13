@@ -45,13 +45,13 @@ export const mockInstitutes: Institute[] = [
 
 export const mockBlogPosts: BlogPost[] = [
   {
-    slug: 'the-future-of-accreditation',
-    title: 'What UKCAS Institutional Accreditation Covers',
+    slug: 'ukcas-quality-review',
+    title: 'What a UKCAS Institutional Quality Review Covers',
     author: 'UKCAS Team',
     date: '2024-07-15',
     imageUrl: 'https://images.unsplash.com/photo-1649860771747-ee7be7afa585?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlZHVjYXRpb24lMjBsZWFybmluZ3xlbnwwfHx8fDE3NTM2OTI3NzR8MA&ixlib=rb-4.1.0&q=80&w=1080',
     excerpt: 'An overview of the assessment areas reviewed under the UKCAS private quality assurance framework.',
-    content: '<p>UKCAS Institutional Accreditation is a private assessment scheme. Institutions are reviewed on governance, curriculum, teaching and learning, staff and resources, student support, assessment and quality improvement.</p><p>UKCAS accreditation does not constitute government accreditation, statutory approval or recognition by a national qualifications regulator.</p>',
+    content: '<p>UKCAS Institutional Quality Review is a private quality assurance service. Institutions are reviewed on governance, curriculum, teaching and learning, staff and resources, student support, assessment and quality improvement.</p><p>A UKCAS Quality Review does not constitute accreditation, government approval, statutory recognition or recognition by a national qualifications regulator.</p>',
   },
   {
     slug: 'why-choose-ukcas',
@@ -59,8 +59,8 @@ export const mockBlogPosts: BlogPost[] = [
     author: 'UKCAS Team',
     date: '2024-06-28',
     imageUrl: 'https://images.unsplash.com/photo-1599081595468-de614fc93694?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlZHVjYXRpb24lMjBsZWFybmluZ3xlbnwwfHx8fDE3NTM2OTI3NzR8MA&ixlib=rb-4.1.0&q=80&w=1080',
-    excerpt: 'A UKCAS accreditation is more than a badge; it\'s a commitment to structured quality assurance and continuous improvement.',
-    content: '<p>UKCAS works with partner institutions through structured assessment, feedback and continuous improvement, alongside certification and online certificate verification services.</p><p>UKCAS accreditation reflects assessment against the UKCAS private quality assurance framework only.</p>',
+    excerpt: 'A UKCAS quality review is more than a badge; it\'s a commitment to structured quality assurance and continuous improvement.',
+    content: '<p>UKCAS works with partner institutions through structured assessment, feedback and continuous improvement, alongside certification and online certificate verification services.</p><p>UKCAS Quality Review reflects assessment against the UKCAS private quality assurance framework only.</p>',
   },
 ];
 

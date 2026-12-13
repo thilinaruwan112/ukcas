@@ -41,7 +41,7 @@ export default function FeaturedInstitutes() {
                 <div className="text-center space-y-4 mb-12">
                     <h2 className="text-3xl md:text-4xl font-bold font-headline">Featured Partners</h2>
                     <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-                        Selected education and training providers holding UKCAS institutional accreditation.
+                        Selected education and training providers that have completed a UKCAS quality review.
                     </p>
                 </div>
                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -81,7 +81,7 @@ export default function FeaturedInstitutes() {
         <div className="text-center space-y-4 mb-12">
           <h2 className="text-3xl md:text-4xl font-bold font-headline">Featured Partners</h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-            Selected education and training providers holding UKCAS institutional accreditation.
+            Selected education and training providers that have completed a UKCAS quality review.
           </p>
         </div>
         

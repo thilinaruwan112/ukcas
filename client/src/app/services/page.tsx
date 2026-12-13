@@ -6,19 +6,19 @@ import { PageIntro } from "@/components/layout/PageIntro";
 
 export const metadata: Metadata = {
   title: 'Our Services',
-  description: 'UKCAS supports education providers through institutional accreditation, programme endorsement, certification, certificate verification, educational consultancy and institutional partnerships.',
+  description: 'UKCAS supports education providers through institutional quality review, programme endorsement, certification, certificate verification, educational consultancy and institutional partnerships.',
   openGraph: {
     title: 'Our Services | UKCAS',
-    description: 'UKCAS supports education providers through institutional accreditation, programme endorsement, certification, certificate verification, educational consultancy and institutional partnerships.',
+    description: 'UKCAS supports education providers through institutional quality review, programme endorsement, certification, certificate verification, educational consultancy and institutional partnerships.',
   },
 };
 
 const services = [
   {
     icon: BadgeCheck,
-    title: "01. Institutional Accreditation",
-    description: "Assessment of education and training providers against the UKCAS private institutional quality assurance framework.",
-    href: "/accreditation",
+    title: "01. Institutional Quality Review",
+    description: "Quality review of education and training providers against the UKCAS private quality assurance framework.",
+    href: "/quality-review",
   },
   {
     icon: ClipboardCheck,

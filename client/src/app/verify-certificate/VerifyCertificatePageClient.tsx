@@ -1,4 +1,5 @@
 'use client';
+import { partnerStatusLabel } from '@/lib/status-label';
 
 import { useState, useEffect } from "react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -158,10 +159,10 @@ export function VerifyCertificatePageClient() {
 
               <div className="flex justify-between items-center bg-muted/60 border p-3.5 rounded-xl">
                 <span className="text-muted-foreground font-medium flex items-center gap-2">
-                  <Building size={16} /> Accreditation Status
+                  <Building size={16} /> Partner Status
                 </span>
                 <Badge variant={result.institute.accreditation_status === 'Accredited' ? 'default' : 'secondary'}>
-                  {result.institute.accreditation_status}
+                  {partnerStatusLabel(result.institute.accreditation_status)}
                 </Badge>
               </div>
             </CardContent>
