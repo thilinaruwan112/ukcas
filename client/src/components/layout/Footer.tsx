@@ -46,7 +46,6 @@ export default function Footer() {
               <li><Link href="/certification" className="text-slate-400 hover:text-white transition-colors">Certification Services</Link></li>
               <li><Link href="/institutes" className="text-slate-400 hover:text-white transition-colors">UKCAS Partner Directory</Link></li>
               <li><Link href="/blog" className="text-slate-400 hover:text-white transition-colors">Blog</Link></li>
-              <li><Link href="/events" className="text-slate-400 hover:text-white transition-colors">Events</Link></li>
             </ul>
           </div>
 

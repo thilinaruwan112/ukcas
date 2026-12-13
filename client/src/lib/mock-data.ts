@@ -1,4 +1,4 @@
-import type { Institute, BlogPost, Event, Certificate, AdminUser, Student } from './types';
+import type { Institute, BlogPost, Certificate, AdminUser, Student } from './types';
 
 export const mockInstitutes: Institute[] = [
   {
@@ -61,25 +61,6 @@ export const mockBlogPosts: BlogPost[] = [
     imageUrl: 'https://images.unsplash.com/photo-1599081595468-de614fc93694?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlZHVjYXRpb24lMjBsZWFybmluZ3xlbnwwfHx8fDE3NTM2OTI3NzR8MA&ixlib=rb-4.1.0&q=80&w=1080',
     excerpt: 'A UKCAS accreditation is more than a badge; it\'s a commitment to structured quality assurance and continuous improvement.',
     content: '<p>UKCAS works with partner institutions through structured assessment, feedback and continuous improvement, alongside certification and online certificate verification services.</p><p>UKCAS accreditation reflects assessment against the UKCAS private quality assurance framework only.</p>',
-  },
-];
-
-export const mockEvents: Event[] = [
-  {
-    slug: 'global-education-summit-2024',
-    title: 'Global Education Summit 2024',
-    date: '2024-11-05',
-    location: 'London, UK',
-    imageUrl: 'https://images.unsplash.com/photo-1651608671506-4d57dfd57ee5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb25mZXJlbmNlJTIwZWR1Y2F0aW9ufGVufDB8fHx8MTc1Mzc4NTk4OXww&ixlib=rb-4.1.0&q=80&w=1080',
-    description: 'A discussion event on educational quality and institutional collaboration.',
-  },
-  {
-    slug: 'accreditation-standards-workshop',
-    title: 'Workshop on the UKCAS Quality Framework',
-    date: '2024-09-20',
-    location: 'Online',
-    imageUrl: 'https://images.unsplash.com/photo-1651608671506-4d57dfd57ee5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb25mZXJlbmNlJTIwZWR1Y2F0aW9ufGVufDB8fHx8MTc1Mzc4NTk4OXww&ixlib=rb-4.1.0&q=80&w=1080',
-    description: 'A virtual workshop for partner institutions on the UKCAS private quality assurance framework.',
   },
 ];
 
