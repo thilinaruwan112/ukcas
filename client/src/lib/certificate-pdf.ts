@@ -242,7 +242,7 @@ export async function generateCertificatePdf(params: {
     thickness: 1.2,
     color: rgb(0, 0, 0),
   });
-  page.drawText('Director of Accreditation', {
+  page.drawText('Authorised Signatory', {
     x: 72,
     y: 154,
     size: 10,

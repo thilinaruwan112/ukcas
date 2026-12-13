@@ -40,15 +40,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     .filter(Boolean)
     .join(', ');
   
-  const description = `View accreditation details for ${institute.name}, located in ${fullAddress}. Status: ${institute.accreditation_status}.`;
+  const description = `View UKCAS partner details for ${institute.name}, located in ${fullAddress}. Status: ${institute.accreditation_status}.`;
   
   const imageUrl = institute.cover_image_path || institute.logo_path;
 
   return {
-    title: `${institute.name} | UKCAS Accredited`,
+    title: `${institute.name} | UKCAS Partner Directory`,
     description: description,
      openGraph: {
-      title: `${institute.name} | UKCAS Accredited`,
+      title: `${institute.name} | UKCAS Partner Directory`,
       description: description,
       images: imageUrl ? [
         {
@@ -59,7 +59,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
      twitter: {
       card: 'summary_large_image',
-      title: `${institute.name} | UKCAS Accredited`,
+      title: `${institute.name} | UKCAS Partner Directory`,
       description: description,
       images: imageUrl ? [imageUrl] : ['https://content-provider.pharmacollege.lk/ukcas/logo-long-1.png'],
     }

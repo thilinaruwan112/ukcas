@@ -86,6 +86,9 @@ export default function RegistrationPage() {
             <CardDescription className="max-w-md mx-auto">
               Complete the form below to begin the accreditation process with UKCAS.
             </CardDescription>
+            <p className="max-w-md mx-auto text-xs text-muted-foreground pt-2">
+              UKCAS accreditation reflects assessment against the UKCAS private quality assurance framework. It does not constitute government accreditation, statutory approval or recognition by a national qualifications regulator.
+            </p>
           </CardHeader>
           <CardContent className="pt-6">
             <form className="space-y-6" onSubmit={handleSubmit}>

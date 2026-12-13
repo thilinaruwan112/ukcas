@@ -161,7 +161,7 @@ export default function PrintAccreditationLetterPage() {
                                 />
                             </div>
                             <div className="border-t-2 border-black w-52 pt-2 mt-2 text-sm">
-                                <p className="font-bold">Director of Accreditation</p>
+                                <p className="font-bold">Authorised Signatory</p>
                                 <p>United Kingdom College of Advanced Studies</p>
                             </div>
                         </div>
