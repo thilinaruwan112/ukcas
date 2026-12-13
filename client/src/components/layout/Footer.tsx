@@ -94,7 +94,7 @@ export default function Footer() {
         </div>
 
         <p className="mt-12 text-xs leading-relaxed text-slate-500 max-w-4xl">
-          Companies House registration and UKRLP registration do not constitute academic accreditation, government endorsement or recognition of qualifications. UKCAS is not an accreditation body or a regulated awarding organisation. UKCAS Quality Review is a private quality assurance service and is not government approval or recognition by a national qualifications regulator.
+          UKCAS provides independent quality assurance, certification and partnership services under its own quality framework. Company and UKPRN details are shown for identification purposes.
         </p>
 
         <div className="border-t border-slate-800/80 mt-6 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
